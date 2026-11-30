@@ -366,8 +366,8 @@
       "etag": "W/\"8fa85b90e7b027eacfc72f71bfb86adfd5692a6b00def0cd33397aced4094088\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-11-29T12:30:28.890Z",
-      "lastRunAt": "2026-11-29T12:30:28.890Z"
+      "lastFetchedAt": "2026-11-30T10:23:39.829Z",
+      "lastRunAt": "2026-11-30T10:23:39.829Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -535,13 +535,14 @@
         "https://shotpipe.io",
         "https://thumbnail.ws",
         "https://localscreenshot.com",
-        "https://shotlane.dev"
+        "https://shotlane.dev",
+        "https://file.cafe"
       ],
-      "etag": "W/\"65b575900c59abeb2d8e9aafca613a2f66a80b5e00e1c495d41d7f8bd47373d7\"",
+      "etag": "W/\"881ede23bfa534a858eafc744f5b855133505d1ca141476ced69cb0ba5e57cbe\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-11-29T12:30:28.890Z",
-      "lastRunAt": "2026-11-29T12:30:28.890Z"
+      "lastFetchedAt": "2026-11-30T10:23:39.829Z",
+      "lastRunAt": "2026-11-30T10:23:39.829Z"
     },
     "show-hn": {
       "initialized": true,
@@ -731,13 +732,28 @@
         "https://github.com/Ri4dH/ramgod",
         "https://fat16.asciitweezers.com",
         "https://scriptor-pro.github.io/luciole-mono",
-        "https://fleetlayer.ai"
+        "https://fleetlayer.ai",
+        "https://github.com/JacobNWolf/opencode-subagent-router",
+        "https://fucked.natey.sh",
+        "https://github.com/oxydizer/rediwm",
+        "https://ksylvestre.itch.io/3d-frog-frenzy",
+        "https://huggingface.co/drmhse/nano-edge-tts-standalone",
+        "https://greatcountry.org",
+        "https://wideband.dev/app?promo=HACKERNEWS",
+        "https://tiberava.online",
+        "https://p.migdal.pl/kanly",
+        "https://david.alvarezrosa.com",
+        "https://pdfbop.com",
+        "https://github.com/adventists-ai/sophon-realtime",
+        "https://canyoureachheaven.com",
+        "https://roomzine.com",
+        "https://github.com/Gleaming0427/videotex-ui"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1795927941,
-      "lastFetchedAt": "2026-11-29T12:30:28.890Z",
-      "lastRunAt": "2026-11-29T12:30:28.890Z"
+      "cursor": 1796016343,
+      "lastFetchedAt": "2026-11-30T10:23:39.829Z",
+      "lastRunAt": "2026-11-30T10:23:39.829Z"
     }
   }
 }
