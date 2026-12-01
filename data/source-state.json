@@ -366,8 +366,8 @@
       "etag": "W/\"8fa85b90e7b027eacfc72f71bfb86adfd5692a6b00def0cd33397aced4094088\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-11-30T10:23:39.829Z",
-      "lastRunAt": "2026-11-30T10:23:39.829Z"
+      "lastFetchedAt": "2026-12-01T10:13:07.223Z",
+      "lastRunAt": "2026-12-01T10:13:07.223Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -538,11 +538,11 @@
         "https://shotlane.dev",
         "https://file.cafe"
       ],
-      "etag": "W/\"881ede23bfa534a858eafc744f5b855133505d1ca141476ced69cb0ba5e57cbe\"",
+      "etag": "W/\"2bc513ec2ee6eefd6859dec9cf7124822633ab348b39949919f719968e95d24e\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-11-30T10:23:39.829Z",
-      "lastRunAt": "2026-11-30T10:23:39.829Z"
+      "lastFetchedAt": "2026-12-01T10:13:07.223Z",
+      "lastRunAt": "2026-12-01T10:13:07.223Z"
     },
     "show-hn": {
       "initialized": true,
@@ -747,13 +747,36 @@
         "https://github.com/adventists-ai/sophon-realtime",
         "https://canyoureachheaven.com",
         "https://roomzine.com",
-        "https://github.com/Gleaming0427/videotex-ui"
+        "https://github.com/Gleaming0427/videotex-ui",
+        "https://app.tinyfloor.com/lobby",
+        "https://comentr.com",
+        "https://devicedaw.github.io",
+        "https://gaidardzhiev.github.io/phosphor",
+        "https://mindmap.twing.dev/transformers/drive",
+        "https://skegdb.com",
+        "https://github.com/hazemdawahi/fewer",
+        "https://github.com/brmmm3/zar-rs",
+        "https://github.com/satviksinha/dictate",
+        "https://localbakery.co",
+        "https://non-ai-hacker-news.maxharrison.me",
+        "https://think-twice.me/public/rely",
+        "https://github.com/infino-ai/infino",
+        "https://symphony.stavros.io",
+        "https://snibl.app",
+        "https://gh-stats.com",
+        "https://gitto.app",
+        "https://books.opendb.app",
+        "https://piano.alexitc.com",
+        "https://github.com/oblomovunleashed/trurl",
+        "https://github.com/JustVugg/bunshin",
+        "https://github.com/AL-255/ventium",
+        "https://github.com/FleetingEcho/lazygitGo"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796016343,
-      "lastFetchedAt": "2026-11-30T10:23:39.829Z",
-      "lastRunAt": "2026-11-30T10:23:39.829Z"
+      "cursor": 1796106602,
+      "lastFetchedAt": "2026-12-01T10:13:07.223Z",
+      "lastRunAt": "2026-12-01T10:13:07.223Z"
     }
   }
 }
