@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:44:01.447Z",
+  "updatedAt": "2026-12-02T09:42:11.828Z",
   "tools": [
     {
       "id": "capcut",
@@ -1696,6 +1696,83 @@
       "guide": false,
       "order": 55,
       "failureCount": 0
+    },
+    {
+      "id": "async-anywhere-a-python-library-for-crossing-between-asyncsync-code",
+      "name": "async-anywhere, a Python library for crossing between async/sync code",
+      "url": "https://news.ycombinator.com/item?id=50722290",
+      "category": "text",
+      "summary": "async-anywhere, a Python library for crossing between async/sync code. Python&#x27;s asyncio ecosystem, especially its tools for crossing between asynchronous and blocking code, is broken in some frustrating ways. I made a library…",
+      "tags": [
+        "AI",
+        "Text"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "text",
+        "async-anywhere",
+        "python",
+        "library",
+        "crossing",
+        "between",
+        "async",
+        "sync",
+        "code",
+        "#x27",
+        "asyncio"
+      ],
+      "monogram": "AA",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-02",
+      "lastChecked": "2026-12-02",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 56
+    },
+    {
+      "id": "gomodel-an-open-source-ai-gateway-litellm-alternative",
+      "name": "GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io",
+      "category": "images",
+      "summary": "GoModel – an open-source AI gateway – LiteLLM alternative. In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I&#x27;m grateful for the warm and enthusiastic reactions. Today…",
+      "tags": [
+        "AI",
+        "Open source",
+        "Images"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "open source",
+        "images",
+        "gomodel",
+        "open-source",
+        "gateway",
+        "litellm",
+        "alternative",
+        "april",
+        "2026",
+        "launched",
+        "was"
+      ],
+      "monogram": "G–",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-02",
+      "lastChecked": "2026-12-02",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 57
     }
   ]
 }
