@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T08:59:04.324Z",
+  "updatedAt": "2026-12-04T13:19:49.632Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -2692,6 +2692,89 @@
       "sourceSection": "Show HN",
       "reason": "category unclear",
       "firstSeenAt": "2026-12-03"
+    },
+    {
+      "id": "turaen-local-first-ai-coding-workspace-for-windows",
+      "name": "Turaen / Local-first AI coding workspace for Windows",
+      "url": "https://turaen.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Turaen / Local-first AI coding workspace for Windows.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-04"
+    },
+    {
+      "id": "mallard-10-qwen-38-with-52x-smaller-kv-cache-similar-performance",
+      "name": "Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance",
+      "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Mallard 1.0 – Qwen 3.8 with 5.2x smaller KV cache, similar performance.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-04"
+    },
+    {
+      "id": "arktype-30-set-theoretic-precompiled-ts-validator",
+      "name": "ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "ArkType 3.0 – Set-theoretic precompiled TS validator. ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-04"
+    },
+    {
+      "id": "free-pdf-road-maps-of-all-of-the-us-canada-and-mexico-in-36-gb",
+      "name": "Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+      "url": "https://ourcommonknowledge.com",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB. I built Common Knowledge Maps after an emergency preparedness workshop earlier this year, as a first step toward developing free and easily shared knowledge references for…",
+      "tags": [
+        "AI",
+        "PDF"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-04"
+    },
+    {
+      "id": "fuck-it-how-i-surrendered-my-privacy-to-agents",
+      "name": "Fuck it – how I surrendered my privacy to agents",
+      "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Fuck it – how I surrendered my privacy to agents.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-04"
     }
   ]
 }

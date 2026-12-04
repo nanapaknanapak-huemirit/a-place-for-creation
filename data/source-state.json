@@ -393,8 +393,8 @@
       "etag": "W/\"4c171de63ec0887e8931785b08647aa2ff102d5b04e28dc370d792005ccc1262\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-03T08:59:04.324Z",
-      "lastRunAt": "2026-12-03T08:59:04.324Z"
+      "lastFetchedAt": "2026-12-04T13:19:49.632Z",
+      "lastRunAt": "2026-12-04T13:19:49.632Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -565,11 +565,11 @@
         "https://shotlane.dev",
         "https://file.cafe"
       ],
-      "etag": "W/\"7efe6da137911ff9c04934af3a383091a383641cae659d3126fa5d553cf4aa91\"",
+      "etag": "W/\"81d3348be7afef4f152b0f2555617e4637d22ccb67a060b58393299ea716e83d\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-03T08:59:04.324Z",
-      "lastRunAt": "2026-12-03T08:59:04.324Z"
+      "lastFetchedAt": "2026-12-04T13:19:49.632Z",
+      "lastRunAt": "2026-12-04T13:19:49.632Z"
     },
     "show-hn": {
       "initialized": true,
@@ -838,13 +838,26 @@
         "https://sealevelmap.io",
         "https://drawdy.io",
         "https://joisig.com/code-like-a-viking",
-        "https://spire-survivors.slay-spire-survivo.workers.dev"
+        "https://spire-survivors.slay-spire-survivo.workers.dev",
+        "https://turaen.com",
+        "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+        "https://github.com/elsehow/cos-kit",
+        "https://arktype.io/docs/blog/3.0",
+        "https://macotron.statico.io",
+        "https://github.com/kleinicke/fastforks",
+        "https://github.com/parterburn/even-more-gestures",
+        "https://ourcommonknowledge.com",
+        "https://dthree.github.io/posts/surrendered-my-privacy-to-agents",
+        "https://github.com/giovantenne/nixorium",
+        "https://github.com/hyscaler/HyScribe",
+        "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+        "https://github.com/adriantips/boltossource"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796274480,
-      "lastFetchedAt": "2026-12-03T08:59:04.324Z",
-      "lastRunAt": "2026-12-03T08:59:04.324Z"
+      "cursor": 1796389547,
+      "lastFetchedAt": "2026-12-04T13:19:49.632Z",
+      "lastRunAt": "2026-12-04T13:19:49.632Z"
     }
   }
 }

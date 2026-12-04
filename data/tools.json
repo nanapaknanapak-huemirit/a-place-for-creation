@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T08:59:04.324Z",
+  "updatedAt": "2026-12-04T13:19:49.632Z",
   "tools": [
     {
       "id": "capcut",
@@ -1962,6 +1962,45 @@
       "auto": true,
       "guide": false,
       "order": 62
+    },
+    {
+      "id": "macotron-good-looking-mac-menu-bar-plugins-with-quickjs-agent-ready",
+      "name": "Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+      "url": "https://macotron.statico.io",
+      "category": "text",
+      "summary": "Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready. Hi folks, I got tired of keeping 15 little mac utilities and dealing with idiosyncrasies, constant updates, bugs that devs wouldn&#x27;t fix, and things that just…",
+      "tags": [
+        "AI",
+        "Design",
+        "Writing"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "design",
+        "writing",
+        "macotron",
+        "good-looking",
+        "mac",
+        "menu",
+        "bar",
+        "plugins",
+        "quickjs",
+        "agent-ready",
+        "folks"
+      ],
+      "monogram": "M–",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-04",
+      "lastChecked": "2026-12-04",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 63
     }
   ]
 }
