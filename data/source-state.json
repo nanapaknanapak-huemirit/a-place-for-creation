@@ -388,13 +388,19 @@
         "https://vgift.us",
         "https://speakereject.com/speaker-test",
         "https://pooplepractice.com/solver",
-        "https://yellowstake.com/tools/agent-desk"
+        "https://yellowstake.com/tools/agent-desk",
+        "https://plainer.app",
+        "https://musepdf.app",
+        "https://dudipdfeditor.in",
+        "https://formatide.com/svg-to-jpg",
+        "https://shoteasy.fun",
+        "https://play.google.com/store/apps/details?id=local.livebridge.free"
       ],
-      "etag": "W/\"4c171de63ec0887e8931785b08647aa2ff102d5b04e28dc370d792005ccc1262\"",
+      "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-04T13:19:49.632Z",
-      "lastRunAt": "2026-12-04T13:19:49.632Z"
+      "lastFetchedAt": "2026-12-05T10:32:05.129Z",
+      "lastRunAt": "2026-12-05T10:32:05.129Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -568,8 +574,8 @@
       "etag": "W/\"81d3348be7afef4f152b0f2555617e4637d22ccb67a060b58393299ea716e83d\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-04T13:19:49.632Z",
-      "lastRunAt": "2026-12-04T13:19:49.632Z"
+      "lastFetchedAt": "2026-12-05T10:32:05.129Z",
+      "lastRunAt": "2026-12-05T10:32:05.129Z"
     },
     "show-hn": {
       "initialized": true,
@@ -851,13 +857,26 @@
         "https://github.com/giovantenne/nixorium",
         "https://github.com/hyscaler/HyScribe",
         "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-        "https://github.com/adriantips/boltossource"
+        "https://github.com/adriantips/boltossource",
+        "https://tomhutman.nl/sdf-world",
+        "https://github.com/hbbio/rc",
+        "https://superdurable.io",
+        "https://offlaneai.com",
+        "https://infotheorylab.github.io/Covert_Chess",
+        "https://forcechains.jkool.dev",
+        "https://pushqueue.dev",
+        "https://komu-forum.vercel.app",
+        "https://tapesplit.org",
+        "https://arewepostquantum.com",
+        "https://news.ycombinator.com/item?id=50762807",
+        "https://github.com/weavon/weavon",
+        "https://github.com/xgp/TwerkOS"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796389547,
-      "lastFetchedAt": "2026-12-04T13:19:49.632Z",
-      "lastRunAt": "2026-12-04T13:19:49.632Z"
+      "cursor": 1796456171,
+      "lastFetchedAt": "2026-12-05T10:32:05.129Z",
+      "lastRunAt": "2026-12-05T10:32:05.129Z"
     }
   }
 }

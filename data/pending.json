@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T13:19:49.632Z",
+  "updatedAt": "2026-12-05T10:32:05.129Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -2775,6 +2775,182 @@
       "sourceSection": "Show HN",
       "reason": "category unclear",
       "firstSeenAt": "2026-12-04"
+    },
+    {
+      "id": "livebridge-subtitle-translator",
+      "name": "LiveBridge Subtitle Translator",
+      "url": "https://play.google.com/store/apps/details?id=local.livebridge.free",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Android app that shows translated captions alongside the recognised speech while you watch a video or livestream. Free · Android 11+ · contains ads and in-app purchases · needs internet · audio capture must be allowed and automatic…",
+      "tags": [
+        "AI",
+        "Video",
+        "Audio"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Language learning and practice",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "sdf-world-exploring-and-editing-a-soft-3d-world-in-rust-and-webgpu",
+      "name": "SDF World – Exploring and editing a soft 3D world in Rust and WebGPU",
+      "url": "https://tomhutman.nl/sdf-world",
+      "category": "video",
+      "categoryConfidence": 0.8500000000000001,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "SDF World – Exploring and editing a soft 3D world in Rust and WebGPU. Hey HN, over the past couple of weeks I’ve been playing with this engine for playable SDF worlds. Code is here: https:&#x2F;&#x2F;github.com&#x2F;ath92&#x2F;sdf-world …",
+      "tags": [
+        "Video",
+        "3D"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "dex-by-superdurable-lightweight-durable-execution-zero-dependencies",
+      "name": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "url": "https://superdurable.io",
+      "category": "text",
+      "categoryConfidence": 0.79,
+      "freeConfidence": 0.95,
+      "freeReason": "free-tier",
+      "summary": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies. Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "ai-tools-that-run-in-browser-via-webgpu-with-no-uploads",
+      "name": "AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com",
+      "category": "text",
+      "categoryConfidence": 0.79,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "AI tools that run in browser via WebGPU with no uploads. Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be…",
+      "tags": [
+        "AI",
+        "Video",
+        "Photos"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "can-ai-agents-secretly-play-chess",
+      "name": "Can AI agents secretly play chess?",
+      "url": "https://infotheorylab.github.io/Covert_Chess",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Can AI agents secretly play chess?.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "plastic-disk-force-chain-simulator",
+      "name": "Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev",
+      "category": "video",
+      "categoryConfidence": 0.73,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Plastic disk force chain simulator. I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You…",
+      "tags": [
+        "AI",
+        "Video"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "pushq-mit-licensed-self-hostable-alternative-to-bullmq-gcp-task",
+      "name": "Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task",
+      "url": "https://pushqueue.dev",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 1,
+      "freeReason": "open-source",
+      "summary": "Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "komu-forum-webrtc-rooms-with-48khz-audio-whiteboards-and-obs-feeds",
+      "name": "Komu Forum – WebRTC rooms with 48kHz audio, whiteboards, and OBS feeds",
+      "url": "https://komu-forum.vercel.app",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Komu Forum – WebRTC rooms with 48kHz audio, whiteboards, and OBS feeds.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "my-little-vhs-digitization-project-that-turned-into-a-family-archive",
+      "name": "My little VHS digitization project that turned into a family archive",
+      "url": "https://tapesplit.org",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "My little VHS digitization project that turned into a family archive. Thirty-one hours of my family&#x27;s home videos, and no idea where to start. So I built something to watch them for me.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "are-we-post-quantum-check-your-sites-tls",
+      "name": "Are we post-quantum? Check your site's TLS",
+      "url": "https://arewepostquantum.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Are we post-quantum? Check your site's TLS.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-05"
     }
   ]
 }
