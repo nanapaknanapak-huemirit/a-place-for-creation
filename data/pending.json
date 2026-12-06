@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T10:32:05.129Z",
+  "updatedAt": "2026-12-06T09:58:45.903Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -2951,6 +2951,143 @@
       "sourceSection": "Show HN",
       "reason": "category unclear",
       "firstSeenAt": "2026-12-05"
+    },
+    {
+      "id": "bebox-back-end-in-a-box-inside-a-single-process",
+      "name": "Bebox – back end in a box, inside a single process",
+      "url": "https://bebox.run",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Bebox – back end in a box, inside a single process. api router, database, route handlers, and more, all in one process. cache settings, auth checks, rate limiting, etc are configured in a TOML. write your handlers in virtually any…",
+      "tags": [
+        "Text"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "d20-bench-code-graded-benchmark-for-llms-as-5e-game-masters",
+      "name": "D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "ibex-a-c-engine-for-polars-and-standalone-dsl",
+      "name": "Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "category": "text",
+      "categoryConfidence": 0.79,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Ibex a C++ engine for Polars and standalone DSL. IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF&#x27;s. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "3700-ai-ugc-reactions-for-tiktok-and-instagram-to-promote-your-app",
+      "name": "3,700 AI UGC reactions for TikTok and Instagram to promote your app",
+      "url": "https://ugcreactionvideos.com",
+      "category": "video",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "3,700 AI UGC reactions for TikTok and Instagram to promote your app.",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "i-built-yapped-a-whatsapp-wrapped-that-runs-in-the-browser",
+      "name": "I built Yapped, a WhatsApp Wrapped that runs in the browser",
+      "url": "https://yapped.devwithcoffee.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "I built Yapped, a WhatsApp Wrapped that runs in the browser.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "vibe-code-a-pelican-riding-your-city",
+      "name": "Vibe code a pelican riding your city",
+      "url": "https://advent-of-slop.quesma.com/day/5",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Vibe code a pelican riding your city. Are LLMs really pelicanmaxxed? Find it out! We run with vibe-coding advent calendar. For Day 5 is it to create a pelican riding a bike through you city (if you prefer, it can be reindeer on an…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "sealbook-run-a-whole-investigation-from-raw-files-to-signed-findings",
+      "name": "SealBook – run a whole investigation from raw files to signed findings",
+      "url": "https://sealbook.org",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "SealBook – run a whole investigation from raw files to signed findings.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-06"
+    },
+    {
+      "id": "chainyourmac-a-scrolling-window-manager-for-macos",
+      "name": "ChainYourMac – a scrolling window manager for macOS",
+      "url": "https://chainyourmac.com",
+      "category": "video",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "ChainYourMac – a scrolling window manager for macOS. Windows live on a horizontal strip; you scroll through them with a trackpad, the keyboard, or now a mouse drag. The engine is built in Rust. Most of the work was fighting macOS…",
+      "tags": [
+        "AI",
+        "Animation"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-06"
     }
   ]
 }

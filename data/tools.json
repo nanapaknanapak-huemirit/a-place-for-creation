@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T10:32:05.129Z",
+  "updatedAt": "2026-12-06T09:58:45.903Z",
   "tools": [
     {
       "id": "capcut",
@@ -2192,6 +2192,45 @@
       "auto": true,
       "guide": false,
       "order": 68
+    },
+    {
+      "id": "gitvolt-20-rewritten-using-gpui-for-massive-performance-improvements",
+      "name": "GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "url": "https://gitvolt.com",
+      "category": "images",
+      "summary": "GitVolt 2.0, rewritten using GPUI for massive performance improvements. Release notes with performance numbers: https:&#x2F;&#x2F;github.com&#x2F;GitVoltApp&#x2F;gitvolt&#x2F;releases&#x2F;tag&#x2F;v2.0.0 For the past couple months…",
+      "tags": [
+        "AI",
+        "Images",
+        "Design"
+      ],
+      "tier": "Free",
+      "tierClass": "tier tier-free",
+      "access": "Browser · Desktop",
+      "keywords": [
+        "ai",
+        "images",
+        "design",
+        "gitvolt",
+        "rewritten",
+        "gpui",
+        "massive",
+        "performance",
+        "improvements",
+        "release",
+        "notes",
+        "numbers"
+      ],
+      "monogram": "G2",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 69
     }
   ]
 }

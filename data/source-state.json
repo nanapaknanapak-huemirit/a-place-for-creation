@@ -399,8 +399,8 @@
       "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-05T10:32:05.129Z",
-      "lastRunAt": "2026-12-05T10:32:05.129Z"
+      "lastFetchedAt": "2026-12-06T09:58:45.903Z",
+      "lastRunAt": "2026-12-06T09:58:45.903Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -571,11 +571,11 @@
         "https://shotlane.dev",
         "https://file.cafe"
       ],
-      "etag": "W/\"81d3348be7afef4f152b0f2555617e4637d22ccb67a060b58393299ea716e83d\"",
+      "etag": "W/\"1b2ff8c938fd73a7280f8b3600a88e6ade94de4934f5a1a19969b882dc7213aa\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-05T10:32:05.129Z",
-      "lastRunAt": "2026-12-05T10:32:05.129Z"
+      "lastFetchedAt": "2026-12-06T09:58:45.903Z",
+      "lastRunAt": "2026-12-06T09:58:45.903Z"
     },
     "show-hn": {
       "initialized": true,
@@ -870,13 +870,26 @@
         "https://arewepostquantum.com",
         "https://news.ycombinator.com/item?id=50762807",
         "https://github.com/weavon/weavon",
-        "https://github.com/xgp/TwerkOS"
+        "https://github.com/xgp/TwerkOS",
+        "https://github.com/csa7mdm/a2a-gateway",
+        "https://bebox.run",
+        "https://github.com/nichochar/ari",
+        "https://d20bench.com",
+        "https://github.com/EdwardLiuyc/kapelle",
+        "https://ibexlang.org/polars.html",
+        "https://ugcreactionvideos.com",
+        "https://yapped.devwithcoffee.com",
+        "https://advent-of-slop.quesma.com/day/5",
+        "https://github.com/microtun/microtun-boot",
+        "https://sealbook.org",
+        "https://gitvolt.com",
+        "https://chainyourmac.com"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796456171,
-      "lastFetchedAt": "2026-12-05T10:32:05.129Z",
-      "lastRunAt": "2026-12-05T10:32:05.129Z"
+      "cursor": 1796534220,
+      "lastFetchedAt": "2026-12-06T09:58:45.903Z",
+      "lastRunAt": "2026-12-06T09:58:45.903Z"
     }
   }
 }
