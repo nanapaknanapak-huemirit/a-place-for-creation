@@ -399,8 +399,8 @@
       "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-06T09:58:45.903Z",
-      "lastRunAt": "2026-12-06T09:58:45.903Z"
+      "lastFetchedAt": "2026-12-07T10:03:03.280Z",
+      "lastRunAt": "2026-12-07T10:03:03.280Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -571,11 +571,11 @@
         "https://shotlane.dev",
         "https://file.cafe"
       ],
-      "etag": "W/\"1b2ff8c938fd73a7280f8b3600a88e6ade94de4934f5a1a19969b882dc7213aa\"",
+      "etag": "W/\"b108eda32b44f9328ea9ad28e4dea6da5107ee0d9feb6a1256a04562678e18cc\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-06T09:58:45.903Z",
-      "lastRunAt": "2026-12-06T09:58:45.903Z"
+      "lastFetchedAt": "2026-12-07T10:03:03.280Z",
+      "lastRunAt": "2026-12-07T10:03:03.280Z"
     },
     "show-hn": {
       "initialized": true,
@@ -883,13 +883,32 @@
         "https://github.com/microtun/microtun-boot",
         "https://sealbook.org",
         "https://gitvolt.com",
-        "https://chainyourmac.com"
+        "https://chainyourmac.com",
+        "https://x.heedeo.com",
+        "https://openfile.to",
+        "https://whatupsf.com",
+        "https://github.com/andronaft/FileForge",
+        "https://github.com/tksuns12/maac",
+        "https://henryspeiser.com/projects/custom-rocket",
+        "https://github.com/velocityzen/Plays",
+        "https://raemond.com/enigma",
+        "https://broodagent.com",
+        "https://obc.wtz.nz",
+        "https://world.cyntro.at",
+        "https://opsh.dev",
+        "https://adaysince.com",
+        "https://thomask.github.io/WaveformQL",
+        "https://structurify.io/en/pptx-fidelity",
+        "https://rootbar.app",
+        "https://github.com/boutell/tinydvd",
+        "https://yofluent.com",
+        "https://pockettools.in/home"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796534220,
-      "lastFetchedAt": "2026-12-06T09:58:45.903Z",
-      "lastRunAt": "2026-12-06T09:58:45.903Z"
+      "cursor": 1796628842,
+      "lastFetchedAt": "2026-12-07T10:03:03.280Z",
+      "lastRunAt": "2026-12-07T10:03:03.280Z"
     }
   }
 }
