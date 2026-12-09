@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T10:26:16.198Z",
+  "updatedAt": "2026-12-09T08:16:11.525Z",
   "tools": [
     {
       "id": "capcut",
@@ -2313,6 +2313,45 @@
       "order": 69,
       "failureCount": 1,
       "lastFailureAt": "2026-12-06T10:26:16.198Z"
+    },
+    {
+      "id": "mouthfle-guess-the-spelling-of-ai-pronounced-nonsense-words",
+      "name": "Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+      "url": "https://mouthfle.hahamoment.dev",
+      "category": "video",
+      "summary": "Mouthfle – Guess the spelling of AI-pronounced nonsense words. I&#x27;ve been enjoying recordings of generated voice and video losing the thread on prompts like \"say 100 a&#x27;s\" [1], so I built a little daily game where you have to guess…",
+      "tags": [
+        "AI",
+        "Video",
+        "Recording"
+      ],
+      "tier": "Free",
+      "tierClass": "tier tier-free",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "video",
+        "recording",
+        "mouthfle",
+        "guess",
+        "spelling",
+        "ai-pronounced",
+        "nonsense",
+        "words",
+        "#x27",
+        "been",
+        "enjoying"
+      ],
+      "monogram": "M–",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 70
     }
   ]
 }

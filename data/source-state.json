@@ -399,8 +399,8 @@
       "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-07T10:03:03.280Z",
-      "lastRunAt": "2026-12-07T10:03:03.280Z"
+      "lastFetchedAt": "2026-12-09T08:16:11.525Z",
+      "lastRunAt": "2026-12-09T08:16:11.525Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -571,11 +571,11 @@
         "https://shotlane.dev",
         "https://file.cafe"
       ],
-      "etag": "W/\"b108eda32b44f9328ea9ad28e4dea6da5107ee0d9feb6a1256a04562678e18cc\"",
+      "etag": "W/\"340da95b22d859dfefed931be0e8388cb408ff184031f812e5f4167e3a7864a4\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-07T10:03:03.280Z",
-      "lastRunAt": "2026-12-07T10:03:03.280Z"
+      "lastFetchedAt": "2026-12-09T08:16:11.525Z",
+      "lastRunAt": "2026-12-09T08:16:11.525Z"
     },
     "show-hn": {
       "initialized": true,
@@ -902,13 +902,50 @@
         "https://rootbar.app",
         "https://github.com/boutell/tinydvd",
         "https://yofluent.com",
-        "https://pockettools.in/home"
+        "https://pockettools.in/home",
+        "https://cloud.hemmingway.io",
+        "https://github.com/1broseidon/hotline",
+        "https://github.com/scosman/resistance-is-futile",
+        "https://yikes.sh",
+        "https://agentic-santa.com",
+        "https://github.com/jin-su-choi/activity-observer",
+        "https://garo-lang.interjectedfuture.com",
+        "https://github.com/OpenMachineLabs/openmachine",
+        "https://github.com/arnaudsm/Relecture",
+        "https://github.com/casco-hq/callhome",
+        "https://kotovm.com",
+        "https://superspl.at/scene/5a0f9818",
+        "https://github.com/riseandignite/minimail",
+        "https://tenlux.tech/ladybird/en",
+        "https://pwfauth.com",
+        "https://quantized.uk/tools/vram-calc",
+        "https://postbirdapp.com",
+        "https://mouthfle.hahamoment.dev",
+        "https://getfrostbyte.dev?via=hn",
+        "https://github.com/EveningStudy/verre",
+        "https://pelican-graph.pelican-graph-pages.workers.dev",
+        "https://testflight.apple.com/join/aTs659p3",
+        "https://therawlogs.com/how-to-master-sales-in-the-shortest-time",
+        "https://defyallchallenges.com",
+        "https://wheretoretire.app",
+        "https://theoma.ai",
+        "https://github.com/dragonflydb/redis-audit-skill",
+        "https://github.com/speakrail/speakrail",
+        "https://github.com/brennoo/rtl51",
+        "https://grandchoeur.com",
+        "https://superlog.sh/blog/introducing-photon",
+        "https://revey.app/en",
+        "https://palimpscape.com",
+        "https://freebankmoney.com",
+        "https://github.com/ayushh0110/Weight-Space-Repair",
+        "https://helsinki.catjam.fi",
+        "https://contextwaise.com"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796628842,
-      "lastFetchedAt": "2026-12-07T10:03:03.280Z",
-      "lastRunAt": "2026-12-07T10:03:03.280Z"
+      "cursor": 1796775603,
+      "lastFetchedAt": "2026-12-09T08:16:11.525Z",
+      "lastRunAt": "2026-12-09T08:16:11.525Z"
     }
   }
 }
