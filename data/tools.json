@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:16:11.525Z",
+  "updatedAt": "2026-12-10T09:25:07.502Z",
   "tools": [
     {
       "id": "capcut",
@@ -2352,6 +2352,45 @@
       "auto": true,
       "guide": false,
       "order": 70
+    },
+    {
+      "id": "tutki-latex-editor-with-sub-second-compile-and-agentic-support",
+      "name": "Tutki – LaTeX editor with sub-second compile and agentic support",
+      "url": "https://tutki.app",
+      "category": "text",
+      "summary": "Tutki – LaTeX editor with sub-second compile and agentic support. Hi HN, I&#x27;m Jack. I&#x27;m going live with an online LaTeX editor. This started as a personal project, mostly because I was sick of running into the compile timeout…",
+      "tags": [
+        "AI",
+        "Writing",
+        "Editor"
+      ],
+      "tier": "Free tier",
+      "tierClass": "tier",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "writing",
+        "editor",
+        "tutki",
+        "latex",
+        "sub-second",
+        "compile",
+        "agentic",
+        "support",
+        "#x27",
+        "jack",
+        "going"
+      ],
+      "monogram": "T–",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-10",
+      "lastChecked": "2026-12-10",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 71
     }
   ]
 }
