@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T09:25:07.502Z",
+  "updatedAt": "2026-12-12T09:13:07.411Z",
   "tools": [
     {
       "id": "capcut",
@@ -2391,6 +2391,44 @@
       "auto": true,
       "guide": false,
       "order": 71
+    },
+    {
+      "id": "i-built-a-desktop-app-for-creating-and-exporting-color-systems",
+      "name": "I built a desktop app for creating and exporting color systems",
+      "url": "https://colorschemer.com/app",
+      "category": "images",
+      "summary": "I built a desktop app for creating and exporting color systems. Hey folks! I got tired of the \"5 color combo\" websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB…",
+      "tags": [
+        "AI",
+        "Design"
+      ],
+      "tier": "Free",
+      "tierClass": "tier tier-free",
+      "access": "Browser · Desktop",
+      "keywords": [
+        "ai",
+        "design",
+        "built",
+        "desktop",
+        "creating",
+        "exporting",
+        "color",
+        "systems",
+        "hey",
+        "folks",
+        "got",
+        "tired"
+      ],
+      "monogram": "IB",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-12",
+      "lastChecked": "2026-12-12",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 72
     }
   ]
 }

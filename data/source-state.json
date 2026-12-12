@@ -399,8 +399,8 @@
       "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-10T09:25:07.502Z",
-      "lastRunAt": "2026-12-10T09:25:07.502Z"
+      "lastFetchedAt": "2026-12-12T09:13:07.411Z",
+      "lastRunAt": "2026-12-12T09:13:07.411Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -569,13 +569,14 @@
         "https://thumbnail.ws",
         "https://localscreenshot.com",
         "https://shotlane.dev",
-        "https://file.cafe"
+        "https://file.cafe",
+        "https://rixl.com"
       ],
-      "etag": "W/\"69e6b8ac3aceca65dfdfcb3aac9dad4920c8c3119551417b20246a466b9d7604\"",
+      "etag": "W/\"79eee6f69ce9678f3d8f196963b57a33d810bad139c9b4669b858269ad52a2c6\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-10T09:25:07.502Z",
-      "lastRunAt": "2026-12-10T09:25:07.502Z"
+      "lastFetchedAt": "2026-12-12T09:13:07.411Z",
+      "lastRunAt": "2026-12-12T09:13:07.411Z"
     },
     "show-hn": {
       "initialized": true,
@@ -959,13 +960,46 @@
         "https://twitter.com/redp314/status/2130027338125721705",
         "https://github.com/aeimer/terraform-azure-ip-ranges",
         "https://github.com/the0807/git-graph-plus",
-        "https://myromanpixel.com"
+        "https://myromanpixel.com",
+        "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+        "https://rdui.app",
+        "https://eraofai.org",
+        "https://github.com/ninjahawk/china-gpu-tracker",
+        "https://birchlabs.co.uk/mizuha-cosmos",
+        "https://github.com/A79-ai/ampup-memory",
+        "https://kylestanfield.com/gpt-scroll",
+        "https://github.com/pandra-io/pandra",
+        "https://github-unwrapped.netlify.app",
+        "https://unplugstays.com",
+        "https://harakamail.com",
+        "https://fardesk.franzai.com",
+        "https://accursedgalaxy.github.io/vk-evolve",
+        "https://huggingface.co/Ricuicui/pioupiou-jepa-1.8",
+        "https://whsp.dev",
+        "https://seg6.space/underlay",
+        "https://github.com/krewbot-organization/LocalMuse",
+        "https://colorschemer.com/app",
+        "https://ascii.kushagraswami.com",
+        "https://producertube.org",
+        "https://github.com/perryTS/code",
+        "https://pistograph.com",
+        "https://merrai.co",
+        "https://news.ycombinator.com/item?id=50840628",
+        "https://runfennec.com",
+        "https://isochrone.dk",
+        "https://simedw.com/2026/12/10/skiva-retro-console",
+        "https://galliumui.dev",
+        "https://muscle.fyi",
+        "https://fenshot.com/read",
+        "https://github.com/discipulab/LiteMatte",
+        "https://github.com/kasimlohar/engram",
+        "https://github.com/pnkfluffy/heavy"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1796880376,
-      "lastFetchedAt": "2026-12-10T09:25:07.502Z",
-      "lastRunAt": "2026-12-10T09:25:07.502Z"
+      "cursor": 1797056585,
+      "lastFetchedAt": "2026-12-12T09:13:07.411Z",
+      "lastRunAt": "2026-12-12T09:13:07.411Z"
     }
   }
 }
