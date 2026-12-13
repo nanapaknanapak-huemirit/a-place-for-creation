@@ -399,8 +399,8 @@
       "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-12T09:13:07.411Z",
-      "lastRunAt": "2026-12-12T09:13:07.411Z"
+      "lastFetchedAt": "2026-12-13T12:12:00.733Z",
+      "lastRunAt": "2026-12-13T12:12:00.733Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -570,13 +570,14 @@
         "https://localscreenshot.com",
         "https://shotlane.dev",
         "https://file.cafe",
-        "https://rixl.com"
+        "https://rixl.com",
+        "https://app.page"
       ],
-      "etag": "W/\"79eee6f69ce9678f3d8f196963b57a33d810bad139c9b4669b858269ad52a2c6\"",
+      "etag": "W/\"b3bfa6dd65abbc1c63b8eee3a2d3af4be262e4efb26c0fee5188fa9ae43ebf2b\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-12T09:13:07.411Z",
-      "lastRunAt": "2026-12-12T09:13:07.411Z"
+      "lastFetchedAt": "2026-12-13T12:12:00.733Z",
+      "lastRunAt": "2026-12-13T12:12:00.733Z"
     },
     "show-hn": {
       "initialized": true,
@@ -993,13 +994,34 @@
         "https://fenshot.com/read",
         "https://github.com/discipulab/LiteMatte",
         "https://github.com/kasimlohar/engram",
-        "https://github.com/pnkfluffy/heavy"
+        "https://github.com/pnkfluffy/heavy",
+        "https://gmnz.xyz/motorlab",
+        "https://afonsopaiva.github.io/kanko",
+        "https://hubris.live",
+        "https://kennelbench.pet",
+        "https://github.com/ch-bas/rocketbox-threejs",
+        "https://github.com/victorcarrico/oiapeda",
+        "https://github.com/tuct/alpstuga-esphome",
+        "https://veeragoni.github.io/hackernews-powertools",
+        "https://caissahub.com/coach",
+        "https://sachoapp.com",
+        "https://twitter.com/AComeau15/status/2131796877485957583",
+        "https://github.com/r3drun3/loop",
+        "https://github.com/abird-ai/zerogravity",
+        "https://cribbinsb.github.io/nanocodec",
+        "https://somereading.com",
+        "https://github.com/cr545l/offidia",
+        "https://github.com/Azzurriii/egron",
+        "https://anypush.app",
+        "https://no-slop-ui.dev",
+        "https://brevier.bizibah.com",
+        "https://github.com/plainprince/pwb"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1797056585,
-      "lastFetchedAt": "2026-12-12T09:13:07.411Z",
-      "lastRunAt": "2026-12-12T09:13:07.411Z"
+      "cursor": 1797132060,
+      "lastFetchedAt": "2026-12-13T12:12:00.733Z",
+      "lastRunAt": "2026-12-13T12:12:00.733Z"
     }
   }
 }

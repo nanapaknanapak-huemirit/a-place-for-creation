@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:13:07.411Z",
+  "updatedAt": "2026-12-13T12:12:00.733Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -4315,6 +4315,217 @@
       "sourceSection": "Show HN",
       "reason": "free access unclear",
       "firstSeenAt": "2026-12-12"
+    },
+    {
+      "id": "interactive-3d-engine-for-learning",
+      "name": "Interactive 3D Engine for Learning",
+      "url": "https://gmnz.xyz/motorlab",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Interactive 3D Engine for Learning.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "local-git-hook-for-active-code-review-help-needed",
+      "name": "Local Git hook for active code review (Help needed)",
+      "url": "https://afonsopaiva.github.io/kanko",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Local Git hook for active code review (Help needed). Hello I made this tool that basically works around pre-commits, and detects when I make some sensitive changes in my code, changes in sensitive paths like &#x2F;auth &#x2F;migration…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "hubris-local-first-unlimited-realtime-collaboration-paid-once",
+      "name": "Hubris – Local first, unlimited realtime collaboration, paid once",
+      "url": "https://hubris.live",
+      "category": "text",
+      "categoryConfidence": 0.79,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Hubris – Local first, unlimited realtime collaboration, paid once. Hubris is a local-first native workspace built in rust that feels like an online app despite being decentralised, with live cursors, and real-time edits just like Figma or…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "kennelbench-which-language-is-the-most-token-efficient-for-crud-apps",
+      "name": "Kennelbench – Which language is the most token-efficient for CRUD apps?",
+      "url": "https://kennelbench.pet",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Kennelbench – Which language is the most token-efficient for CRUD apps?. Everyone keeps saying that Rust is the perfect LLM language for software engineering. I wanted to know if that is true. To find out I setup a series of 18 OpenAPI…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "a-chess-coach-that-tells-you-why-a-move-was-bad-not-just-that-it-was",
+      "name": "A chess coach that tells you why a move was bad, not just that it was",
+      "url": "https://caissahub.com/coach",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "A chess coach that tells you why a move was bad, not just that it was.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "sacho-automatic-musical-recording-and-notation",
+      "name": "Sacho – Automatic Musical Recording and Notation",
+      "url": "https://sachoapp.com",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Sacho – Automatic Musical Recording and Notation. Hello, I would like to show you a desktop app I&#x27;ve developed that has made my life easier as a musician that likes to play and record music spontaneously. Video demonstration…",
+      "tags": [
+        "AI",
+        "Video",
+        "Audio"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "astra-63-adapted-ted-chiangs-understand-into-an-11-minute-film",
+      "name": "Astra 6.3 adapted Ted Chiang's \"Understand\" into an 11-minute film",
+      "url": "https://twitter.com/AComeau15/status/2131796877485957583",
+      "category": "video",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Astra 6.3 adapted Ted Chiang's \"Understand\" into an 11-minute film.",
+      "tags": [
+        "Video"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "i-left-ai-agents-running-for-15-days-to-build-a-video-codec",
+      "name": "I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec",
+      "category": "video",
+      "categoryConfidence": 0.73,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "I left AI agents running for 15 days to build a video codec.",
+      "tags": [
+        "AI",
+        "Video"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "somereading-letterboxd-for-open-web-writers",
+      "name": "SomeReading – Letterboxd for open-web writers",
+      "url": "https://somereading.com",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "SomeReading – Letterboxd for open-web writers. I built SomeReading to track what I read on the web, write down my thoughts on each piece, share lists with friends, and follow writers regardless of where they publish (personal blogs…",
+      "tags": [
+        "Video",
+        "Design",
+        "Writing"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "anypush-send-push-notifications-to-your-phone",
+      "name": "Anypush – Send push notifications to your phone",
+      "url": "https://anypush.app",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Anypush – Send push notifications to your phone.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "no-slop-ui",
+      "name": "No Slop UI",
+      "url": "https://no-slop-ui.dev",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "No Slop UI. My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I&#x27;m anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-13"
+    },
+    {
+      "id": "brevier-a-reading-browser-on-rust-no-webview-no-css-no-js",
+      "name": "Brevier – a reading browser on Rust (no webview, no CSS, no JS)",
+      "url": "https://brevier.bizibah.com",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Brevier – a reading browser on Rust (no webview, no CSS, no JS). I built a browser in Rust that fetches content from a web page, converts it to Markdown, and displays it. It&#x27;s available on Google Play, F-Droid, Flatpak (its own…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-13"
     }
   ]
 }

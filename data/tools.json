@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:13:07.411Z",
+  "updatedAt": "2026-12-13T12:12:00.733Z",
   "tools": [
     {
       "id": "capcut",
@@ -2429,6 +2429,82 @@
       "auto": true,
       "guide": false,
       "order": 72
+    },
+    {
+      "id": "apppage",
+      "name": "app.page",
+      "url": "https://app.page",
+      "category": "images",
+      "summary": "A website builder for landing, support and privacy pages that app stores ask for. Free for 1 app, and includes access to all themes, multi-language support, free subdomain with a small app.page badge and hosting. It also has a free…",
+      "tags": [
+        "AI"
+      ],
+      "tier": "Free tier",
+      "tierClass": "tier",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "page",
+        "website",
+        "builder",
+        "landing",
+        "support",
+        "privacy",
+        "pages",
+        "stores",
+        "ask",
+        "includes",
+        "access"
+      ],
+      "monogram": "Ap",
+      "source": "free-for-dev",
+      "sourceUrl": "https://raw.githubusercontent.com/ripienaar/free-for-dev/master/README.md",
+      "sourceSection": "Design and UI",
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 73
+    },
+    {
+      "id": "hacker-news-power-tools",
+      "name": "Hacker News Power Tools",
+      "url": "https://veeragoni.github.io/hackernews-powertools",
+      "category": "images",
+      "summary": "Hacker News Power Tools. I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top…",
+      "tags": [
+        "AI",
+        "Open source",
+        "Design"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "open source",
+        "design",
+        "hacker",
+        "news",
+        "power",
+        "built",
+        "because",
+        "its",
+        "fun",
+        "useful",
+        "hope"
+      ],
+      "monogram": "HN",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 74
     }
   ]
 }
