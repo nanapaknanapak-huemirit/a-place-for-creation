@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:12:00.733Z",
+  "updatedAt": "2026-12-13T13:10:06.357Z",
   "tools": [
     {
       "id": "capcut",
@@ -24,13 +24,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 1,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.143Z"
+      "failureCount": 0
     },
     {
       "id": "clipchamp",
@@ -53,13 +52,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 2,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.145Z"
+      "failureCount": 0
     },
     {
       "id": "canva-video",
@@ -82,13 +80,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 3,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.146Z"
+      "failureCount": 0
     },
     {
       "id": "davinci-resolve",
@@ -113,13 +110,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 4,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.148Z"
+      "failureCount": 0
     },
     {
       "id": "shotcut",
@@ -140,13 +136,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 5,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.150Z"
+      "failureCount": 0
     },
     {
       "id": "kdenlive",
@@ -170,13 +165,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 6,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.152Z"
+      "failureCount": 0
     },
     {
       "id": "obs-studio",
@@ -201,13 +195,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 7,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.154Z"
+      "failureCount": 0
     },
     {
       "id": "handbrake",
@@ -231,13 +224,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 8,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.154Z"
+      "failureCount": 0
     },
     {
       "id": "veed",
@@ -261,13 +253,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 9,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.156Z"
+      "failureCount": 0
     },
     {
       "id": "kapwing",
@@ -288,13 +279,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 10,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.157Z"
+      "failureCount": 0
     },
     {
       "id": "descript",
@@ -318,13 +308,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 11,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.158Z"
+      "failureCount": 0
     },
     {
       "id": "adobe-firefly-video",
@@ -349,13 +338,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 12,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.158Z"
+      "failureCount": 0
     },
     {
       "id": "google-flow",
@@ -380,13 +368,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 13,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.159Z"
+      "failureCount": 0
     },
     {
       "id": "dreamina",
@@ -410,13 +397,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 14,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.161Z"
+      "failureCount": 0
     },
     {
       "id": "pixverse",
@@ -441,13 +427,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 15,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.161Z"
+      "failureCount": 0
     },
     {
       "id": "pexels-videos",
@@ -473,13 +458,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 16,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.162Z"
+      "failureCount": 0
     },
     {
       "id": "chatgpt",
@@ -505,13 +489,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 17,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.164Z"
+      "failureCount": 0
     },
     {
       "id": "claude",
@@ -536,13 +519,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 18,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.165Z"
+      "failureCount": 0
     },
     {
       "id": "gemini",
@@ -567,13 +549,13 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "needs_review",
       "auto": false,
       "guide": true,
       "order": 19,
-      "failureCount": 4,
-      "lastFailureAt": "2026-12-06T10:26:16.165Z"
+      "failureCount": 5,
+      "lastFailureAt": "2026-12-13T13:10:02.358Z"
     },
     {
       "id": "microsoft-copilot",
@@ -598,13 +580,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 20,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.166Z"
+      "failureCount": 0
     },
     {
       "id": "perplexity",
@@ -628,13 +609,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 21,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.167Z"
+      "failureCount": 0
     },
     {
       "id": "notebooklm",
@@ -659,13 +639,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 22,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.168Z"
+      "failureCount": 0
     },
     {
       "id": "google-docs",
@@ -690,13 +669,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 23,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.169Z"
+      "failureCount": 0
     },
     {
       "id": "notion",
@@ -721,13 +699,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 24,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.169Z"
+      "failureCount": 0
     },
     {
       "id": "obsidian",
@@ -752,13 +729,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 25,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.170Z"
+      "failureCount": 0
     },
     {
       "id": "libreoffice",
@@ -783,13 +759,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 26,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.170Z"
+      "failureCount": 0
     },
     {
       "id": "grammarly",
@@ -813,13 +788,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 27,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.172Z"
+      "failureCount": 0
     },
     {
       "id": "languagetool",
@@ -844,13 +818,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 28,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.173Z"
+      "failureCount": 0
     },
     {
       "id": "quillbot",
@@ -874,13 +847,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 29,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.173Z"
+      "failureCount": 0
     },
     {
       "id": "deepl",
@@ -904,13 +876,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 30,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.174Z"
+      "failureCount": 0
     },
     {
       "id": "hemingway-editor",
@@ -934,13 +905,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 31,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.174Z"
+      "failureCount": 0
     },
     {
       "id": "canva",
@@ -964,13 +934,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 32,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.175Z"
+      "failureCount": 0
     },
     {
       "id": "photopea",
@@ -995,13 +964,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 33,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.176Z"
+      "failureCount": 0
     },
     {
       "id": "gimp",
@@ -1026,13 +994,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 34,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.176Z"
+      "failureCount": 0
     },
     {
       "id": "krita",
@@ -1056,13 +1023,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 35,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.177Z"
+      "failureCount": 0
     },
     {
       "id": "inkscape",
@@ -1086,13 +1052,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 36,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.177Z"
+      "failureCount": 0
     },
     {
       "id": "pixlr",
@@ -1117,13 +1082,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 37,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.178Z"
+      "failureCount": 0
     },
     {
       "id": "adobe-express",
@@ -1148,13 +1112,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 38,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.179Z"
+      "failureCount": 0
     },
     {
       "id": "figma",
@@ -1179,13 +1142,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 39,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.179Z"
+      "failureCount": 0
     },
     {
       "id": "unsplash",
@@ -1210,13 +1172,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 40,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.180Z"
+      "failureCount": 0
     },
     {
       "id": "pexels",
@@ -1241,13 +1202,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 41,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.181Z"
+      "failureCount": 0
     },
     {
       "id": "pixabay",
@@ -1272,13 +1232,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 42,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.181Z"
+      "failureCount": 0
     },
     {
       "id": "bing-image-creator",
@@ -1304,13 +1263,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 43,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.182Z"
+      "failureCount": 0
     },
     {
       "id": "krea",
@@ -1335,13 +1293,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 44,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.184Z"
+      "failureCount": 0
     },
     {
       "id": "leonardo-ai",
@@ -1368,13 +1325,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 45,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.184Z"
+      "failureCount": 0
     },
     {
       "id": "ideogram",
@@ -1399,13 +1355,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 46,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.185Z"
+      "failureCount": 0
     },
     {
       "id": "squoosh",
@@ -1430,13 +1385,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 47,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.185Z"
+      "failureCount": 0
     },
     {
       "id": "coolors",
@@ -1460,13 +1414,12 @@
       "source": "curated",
       "sourceUrl": null,
       "addedAt": "2026-11-19",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": false,
       "guide": true,
       "order": 48,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.186Z"
+      "failureCount": 0
     },
     {
       "id": "musset-open-source-scrivener-alternative-with-an-ai-that-never-writes",
@@ -1501,13 +1454,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-21",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 49,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.187Z"
+      "failureCount": 0
     },
     {
       "id": "taskless-turn-agentsmd-and-pr-comments-into-runnable-checks",
@@ -1542,13 +1494,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 50,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.187Z"
+      "failureCount": 0
     },
     {
       "id": "rmux-a-lightweight-gpu-rendered-terminal-workspace",
@@ -1583,13 +1534,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 51,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.188Z"
+      "failureCount": 0
     },
     {
       "id": "a-free-creative-suite-built-in-rust-for-ai-collaboration",
@@ -1624,13 +1574,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-24",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 52,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.188Z"
+      "failureCount": 0
     },
     {
       "id": "lightscale-ai-a-language-for-llms-to-write-business-software",
@@ -1664,13 +1613,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-25",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 53,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.189Z"
+      "failureCount": 0
     },
     {
       "id": "olumino-a-markdown-notes-and-spaced-repetition-app",
@@ -1703,13 +1651,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-26",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 54,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.190Z"
+      "failureCount": 0
     },
     {
       "id": "europe-instead-find-the-european-version-of-the-tools-you-use",
@@ -1743,13 +1690,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-11-28",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 55,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.190Z"
+      "failureCount": 0
     },
     {
       "id": "async-anywhere-a-python-library-for-crossing-between-asyncsync-code",
@@ -1783,13 +1729,13 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-02",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 56,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.191Z"
+      "failureCount": 2,
+      "lastFailureAt": "2026-12-13T13:10:04.282Z"
     },
     {
       "id": "gomodel-an-open-source-ai-gateway-litellm-alternative",
@@ -1824,13 +1770,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-02",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 57,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.191Z"
+      "failureCount": 0
     },
     {
       "id": "whisper-web",
@@ -1864,13 +1809,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Speech-to-text and transcription",
       "addedAt": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 58,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.192Z"
+      "failureCount": 0
     },
     {
       "id": "chart-my-stitch",
@@ -1904,13 +1848,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Raster image editing and photo management",
       "addedAt": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 59,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.193Z"
+      "failureCount": 0
     },
     {
       "id": "locark",
@@ -1943,13 +1886,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Notes and personal knowledge bases",
       "addedAt": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 60,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.193Z"
+      "failureCount": 0
     },
     {
       "id": "pdf2web",
@@ -1982,13 +1924,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "PDF creation, editing, merging and splitting",
       "addedAt": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 61,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.194Z"
+      "failureCount": 0
     },
     {
       "id": "transtotext",
@@ -2023,13 +1964,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Speech-to-text and transcription",
       "addedAt": "2026-12-03",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 62,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.194Z"
+      "failureCount": 0
     },
     {
       "id": "macotron-good-looking-mac-menu-bar-plugins-with-quickjs-agent-ready",
@@ -2064,13 +2004,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-04",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 63,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.195Z"
+      "failureCount": 0
     },
     {
       "id": "musepdf",
@@ -2105,13 +2044,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "PDF creation, editing, merging and splitting",
       "addedAt": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 64,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.196Z"
+      "failureCount": 0
     },
     {
       "id": "shoteasy",
@@ -2146,13 +2084,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Image conversion, compression and resizing",
       "addedAt": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 65,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.197Z"
+      "failureCount": 0
     },
     {
       "id": "plainer",
@@ -2185,13 +2122,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Notes and personal knowledge bases",
       "addedAt": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 66,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.197Z"
+      "failureCount": 0
     },
     {
       "id": "dudi-pdf-editor",
@@ -2226,13 +2162,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "PDF creation, editing, merging and splitting",
       "addedAt": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 67,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.197Z"
+      "failureCount": 0
     },
     {
       "id": "formatide-svg-to-jpg",
@@ -2265,13 +2200,12 @@
       "sourceUrl": "https://raw.githubusercontent.com/kritagyadubey/awesome-tools/main/README.md",
       "sourceSection": "Image conversion, compression and resizing",
       "addedAt": "2026-12-05",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 68,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.197Z"
+      "failureCount": 0
     },
     {
       "id": "gitvolt-20-rewritten-using-gpui-for-massive-performance-improvements",
@@ -2306,13 +2240,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-06",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
       "order": 69,
-      "failureCount": 1,
-      "lastFailureAt": "2026-12-06T10:26:16.198Z"
+      "failureCount": 0
     },
     {
       "id": "mouthfle-guess-the-spelling-of-ai-pronounced-nonsense-words",
@@ -2347,11 +2280,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-09",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
-      "order": 70
+      "order": 70,
+      "failureCount": 0
     },
     {
       "id": "tutki-latex-editor-with-sub-second-compile-and-agentic-support",
@@ -2386,11 +2320,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-10",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
-      "order": 71
+      "order": 71,
+      "failureCount": 0
     },
     {
       "id": "i-built-a-desktop-app-for-creating-and-exporting-color-systems",
@@ -2424,11 +2359,12 @@
       "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
       "sourceSection": "Show HN",
       "addedAt": "2026-12-12",
-      "lastChecked": "2026-12-12",
+      "lastChecked": "2026-12-13",
       "status": "active",
       "auto": true,
       "guide": false,
-      "order": 72
+      "order": 72,
+      "failureCount": 0
     },
     {
       "id": "apppage",
@@ -2465,7 +2401,8 @@
       "status": "active",
       "auto": true,
       "guide": false,
-      "order": 73
+      "order": 73,
+      "failureCount": 0
     },
     {
       "id": "hacker-news-power-tools",
@@ -2504,7 +2441,8 @@
       "status": "active",
       "auto": true,
       "guide": false,
-      "order": 74
+      "order": 74,
+      "failureCount": 0
     }
   ]
 }
