@@ -399,8 +399,8 @@
       "etag": "W/\"b672c4c96fe1ccbd44283128b610b4fda08f9cb1ea5b37cc942f103efe2822ec\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-14T10:30:54.389Z",
-      "lastRunAt": "2026-12-14T10:30:54.389Z"
+      "lastFetchedAt": "2026-12-15T10:19:15.286Z",
+      "lastRunAt": "2026-12-15T10:19:15.286Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -576,8 +576,8 @@
       "etag": "W/\"725ff4e0bce008af113fae74fbe1f5f77efb684e22f7d8884d1facef328dd363\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-14T10:30:54.389Z",
-      "lastRunAt": "2026-12-14T10:30:54.389Z"
+      "lastFetchedAt": "2026-12-15T10:19:15.286Z",
+      "lastRunAt": "2026-12-15T10:19:15.286Z"
     },
     "show-hn": {
       "initialized": true,
@@ -1032,13 +1032,40 @@
         "https://github.com/dominik-meszaros/tuck",
         "https://github.com/apoorvdarshan/compilm/tree/main/films/four",
         "https://wanmint.com",
-        "https://new-page.me"
+        "https://new-page.me",
+        "https://gremlins.dev/0.9/usage/agents",
+        "https://noisehuntlab.com/lab/inflation-town",
+        "https://radicle.dpc.pw/nodes/radicle.dpc.pw/rad:z2L45WkPes8KgaUZxLP1x27buvydm",
+        "https://ipv4.dev.sarl",
+        "https://svglinux.pages.dev",
+        "https://huggingface.co/spaces/akulasairohit/sanskrit-nlp-leaderboard",
+        "https://potatotimer.com",
+        "https://dthree.github.io/cat-home-simulator",
+        "https://github.com/gradiated/grad",
+        "https://github.com/runtypelabs/rsim",
+        "https://silknest.app",
+        "https://github.com/Mischou01/penultimate",
+        "https://bbodi.github.io/pomarlang",
+        "https://mjanssen.nl/devbeacon",
+        "https://gripto.io",
+        "https://github.com/yamafaktory/formal",
+        "https://p3dk.com",
+        "https://rtsonline.io",
+        "https://chonk.gg",
+        "https://github.com/gnawbit/tabretake",
+        "https://github.com/sortforge/ttsort",
+        "https://vulpi-apps.github.io",
+        "https://wallofdecks.com",
+        "https://github.com/skillland-io/skill-validator",
+        "https://lionsql.com",
+        "https://clackety.hunvreus.workers.dev",
+        "https://github.com/Aayush-683/yap-fc"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1797231226,
-      "lastFetchedAt": "2026-12-14T10:30:54.389Z",
-      "lastRunAt": "2026-12-14T10:30:54.389Z"
+      "cursor": 1797308051,
+      "lastFetchedAt": "2026-12-15T10:19:15.286Z",
+      "lastRunAt": "2026-12-15T10:19:15.286Z"
     }
   }
 }
