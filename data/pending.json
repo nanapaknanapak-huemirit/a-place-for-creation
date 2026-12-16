@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:19:15.286Z",
+  "updatedAt": "2026-12-16T09:34:41.451Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -5010,6 +5010,664 @@
       "sourceSection": "Show HN",
       "reason": "free access unclear",
       "firstSeenAt": "2026-12-15"
+    },
+    {
+      "id": "qilivo-remove-image-background",
+      "name": "Qilivo Remove Image Background",
+      "url": "https://qilivo.com/en/image/background-removal",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Isolates a subject on-device with U²-NetP and refines the mask with keep and erase regions. Free · no account or payment · first model run downloads about 19 MB · 64 MiB input limit · local processing depends on available memory.",
+      "tags": [
+        "AI",
+        "Images"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "AI photo editing, upscaling, restoration and background removal",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "batchbg",
+      "name": "BatchBG",
+      "url": "https://batchbg.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Removes backgrounds from a whole folder of photos with an in-browser model and exports one ZIP, without uploading photos. Free · Local/offline in browser · no account · batch size depends on device memory; desktop browser recommended.",
+      "tags": [
+        "Photos"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "AI photo editing, upscaling, restoration and background removal",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "voicehue",
+      "name": "VoiceHue",
+      "url": "https://voicehue.com/text-to-speech/japanese",
+      "category": "video",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.95,
+      "freeReason": "free-tier",
+      "summary": "Turns Japanese text into spoken examples that learners can replay or download as MP3 files using a Standard cloud voice. Free tier · daily limits apply · 1,000 characters per conversion as a guest, 3,000 when signed in · premium voices and…",
+      "tags": [
+        "AI",
+        "Text"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "AI text-to-speech and voice cloning",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "whisper-ai",
+      "name": "Whisper AI",
+      "url": "https://whisperai.dev/offline-audio-to-text",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.95,
+      "freeReason": "free-tier",
+      "summary": "Transcribes audio and video in the browser with editable timestamps and SRT and WebVTT export. Free tier · Local/offline · no account for local mode · up to 20 minutes and 200 MB per file · first run downloads a model · optional Pro cloud…",
+      "tags": [
+        "AI",
+        "Video",
+        "Audio"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Speech-to-text and transcription",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "pepys-transcribe",
+      "name": "Pepys Transcribe",
+      "url": "https://pepys.co",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Converts audio and video recordings to editable transcripts with timestamps and subtitle exports. Free credits · 60 minutes once on signup, no card · credits never expire · optional speaker labels use 1.5× credits.",
+      "tags": [
+        "Video",
+        "Audio",
+        "Subtitles"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Speech-to-text and transcription",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "doc-tool-shed",
+      "name": "Doc Tool Shed",
+      "url": "https://doctoolshed.com",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Fills in document templates in the browser and exports editable Word files or PDFs. Free · no account required.",
+      "tags": [
+        "PDF"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Documents and office suites",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "rapper-name-generator",
+      "name": "Rapper Name Generator",
+      "url": "https://rappernamegenerator.com",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Combines a seed, style and name format into eight rap-name ideas, with a local shortlist and TXT download. Free · no account · browser-based combinations, not an LLM · favorites stay on the device; names need independent trademark checks.",
+      "tags": [
+        "Text"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Dictionaries, thesauri and text utilities",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "ugc-script-and-prompt-editor",
+      "name": "UGC Script and Prompt Editor",
+      "url": "https://aivideoads.app/tools/ugc-prompt-generator",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Turns approved product facts into three editable ad-script starters and video prompts, then copies or downloads the text locally. Free · no account or generation credits for this browser template editor · outputs text only, not a finished…",
+      "tags": [
+        "Video",
+        "Text",
+        "Editor"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Dictionaries, thesauri and text utilities",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "nail-art-preference-brief",
+      "name": "Nail Art Preference Brief",
+      "url": "https://nailartlibrary.com/nail-art-generator",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Combines six nail-art preferences into a copyable or downloadable text brief for a discussion with a nail technician. Free · no account, name, email or WhatsApp needed for local copy/TXT · text brief only, not an image generator or…",
+      "tags": [
+        "AI",
+        "Images",
+        "Text"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Dictionaries, thesauri and text utilities",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "image-edit-boundary-checker",
+      "name": "Image Edit Boundary Checker",
+      "url": "https://queststudio.io/free-tools/image-edit-boundary-checker",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Compares two same-size images and highlights pixel changes outside a rectangle the user marks. Free · no account · local/browser processing · matching source and edit dimensions required.",
+      "tags": [
+        "Images"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Raster image editing and photo management",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "wrapped-me",
+      "name": "Wrapped Me",
+      "url": "https://wrappedme.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Turns six highlights you write, or a short recap you paste from ChatGPT, into editable year-in-review cards exported as square, story or landscape PNGs. Free · no account required · small wrappedme.com watermark on every card.",
+      "tags": [
+        "Images"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Raster image editing and photo management",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "promlabai",
+      "name": "PROMLABAI",
+      "url": "https://promlabai.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Browser image editor with layers, lettering, creative effects, Real-ESRGAN restoration and PNG export. Free · proprietary browser editor · FLUX.2 generation needs a compatible user-supplied GPU and one-time setup · public 3D Studio preview…",
+      "tags": [
+        "AI",
+        "Images",
+        "Editor"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Raster image editing and photo management",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "mediatranscode2",
+      "name": "MediaTranscode2",
+      "url": "https://mediatranscode.vercel.app",
+      "category": "video",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Converts MP4, MOV and MKV clips to MP4 and lets guests preview and download the output. Free · guest access · server uploads up to 750 MiB and one hour · clips up to 100 MiB and ten minutes can be compressed on-device; larger jobs use a…",
+      "tags": [
+        "Video"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Media conversion, compression and subtitles",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "studiocalcs",
+      "name": "StudioCalcs",
+      "url": "https://studiocalcs.com",
+      "category": "video",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Calculates tempo-synced delay and pre-delay, room RT60 estimates and uncompressed audio file sizes in the browser. Free · no account or installation required · RT60 is a formula-based estimate.",
+      "tags": [
+        "Audio"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Audio editing, music production and podcasting",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "lyriccut",
+      "name": "LyricCut",
+      "url": "https://lyriccut.app",
+      "category": "video",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Select lines of time-synced lyrics to cut a local recording in the browser, then export the selection as MP3 or WAV. Free · no account or audio upload required · needs an LRC file or manually synced lines.",
+      "tags": [
+        "Audio",
+        "Recording"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Audio editing, music production and podcasting",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "thumbspdf",
+      "name": "ThumbsPDF",
+      "url": "https://thumbspdf.com",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Browser PDF suite for merging, compressing, splitting, signing, redacting, OCR, translation and Office conversions with processing on the device. Free · Local/offline · no account or watermark · OCR and translation tools download a model…",
+      "tags": [
+        "PDF",
+        "Translation"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "PDF creation, editing, merging and splitting",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "get-compress-pdf-to-200kb",
+      "name": "Get Compress PDF to 200KB",
+      "url": "https://getcompresspdfto200kb.com/compress-pdf-to-200kb",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Compresses PDFs in the browser toward a fixed 200,000-byte target and reports the actual result size before download. Free · no account for compression · best-effort output can exceed the target; review every page and the receiving form's…",
+      "tags": [
+        "PDF"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "PDF creation, editing, merging and splitting",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "pricelab-csv-check",
+      "name": "PriceLab CSV Check",
+      "url": "https://studio.pnlee.su/pricelab/en",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Checks a WooCommerce price CSV for missing or duplicate SKUs and invalid prices, then exports rows that pass. Free · no account · CSV processed in the browser · regular-price updates for existing simple products only; paid staging help is…",
+      "tags": [],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "File and format conversion",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "md-convert-paste-to-markdown",
+      "name": "MD Convert – Paste to Markdown",
+      "url": "https://mdconvert.net/paste-to-markdown",
+      "category": "text",
+      "categoryConfidence": 0.79,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Converts copied webpage content into Markdown headings, lists, links and simple tables in the browser. Free · no account required · 1 million characters per paste · plain-text clipboard content keeps line breaks only; complex tables may…",
+      "tags": [
+        "AI",
+        "Text"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "File and format conversion",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "photo-tool-shed",
+      "name": "Photo Tool Shed",
+      "url": "https://phototoolshed.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Resizes and compresses image batches, converts HEIC and WebP and crops images in the browser. Free · no account · files processed locally · batch size depends on device memory.",
+      "tags": [
+        "Images",
+        "Photos"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Image conversion, compression and resizing",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "thumbsphoto",
+      "name": "ThumbsPhoto",
+      "url": "https://thumbsphoto.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Browser photo toolkit for background removal, compression, resizing, format conversion, cropping, upscaling and image-to-text with processing on the device. Free · Local/offline · no account or watermark · AI tools download a model on…",
+      "tags": [
+        "AI",
+        "Images",
+        "Photos"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Image conversion, compression and resizing",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "datahub-heic-to-jpg",
+      "name": "DataHub HEIC to JPG",
+      "url": "https://datahub.ac.cn/tools/heic-to-jpg",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Converts multiple HEIC photos to JPG in the browser and downloads the results together in one ZIP. Free · no account required · processed in the browser.",
+      "tags": [
+        "Photos"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Image conversion, compression and resizing",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "avifcrate",
+      "name": "AVIFCrate",
+      "url": "https://avifcrate.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Batch-converts 8-, 10- and 12-bit AVIF images to JPEG in the browser, with quality and background controls. Free · Local/offline · HDR becomes 8-bit JPEG; animated AVIF exports its first frame.",
+      "tags": [
+        "Images"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Image conversion, compression and resizing",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "jlpt-read",
+      "name": "JLPT Read",
+      "url": "https://jlptread.com/words/furigana",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Japanese graded reading (JLPT N5–N1) and a no-login browser study toolkit with a furigana converter, KanjiVG stroke-order animations, printable PDF worksheets, kana charts and kana typing practice. Free · no signup required for tools ·…",
+      "tags": [
+        "PDF",
+        "Animation"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Language learning and practice",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "parle-french-vowel-trainer",
+      "name": "Parle French Vowel Trainer",
+      "url": "https://getparle.app/french-vowel-trainer",
+      "category": "text",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Compare 14 French vowel targets with IPA, audio and mouth-position cues, then try a six-question listening round. Free · no account or microphone · the quiz uses isolated synthetic vowels.",
+      "tags": [
+        "AI",
+        "Audio"
+      ],
+      "source": "awesome-tools",
+      "sourceLabel": "Awesome Tools",
+      "sourceSection": "Language learning and practice",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "claix",
+      "name": "Claix",
+      "url": "https://claix.dev",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.95,
+      "freeReason": "free-tier",
+      "summary": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals…",
+      "tags": [
+        "AI"
+      ],
+      "source": "free-for-dev",
+      "sourceLabel": "free-for.dev",
+      "sourceSection": "Generative AI",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "weflayr",
+      "name": "Weflayr",
+      "url": "https://weflayr.com",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use…",
+      "tags": [
+        "AI"
+      ],
+      "source": "free-for-dev",
+      "sourceLabel": "free-for.dev",
+      "sourceSection": "Generative AI",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "screenshotengine",
+      "name": "ScreenshotEngine",
+      "url": "https://screenshotengine.com",
+      "category": "images",
+      "categoryConfidence": 0.95,
+      "freeConfidence": 0.95,
+      "freeReason": "free-tier",
+      "summary": "A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per…",
+      "tags": [
+        "Video",
+        "Images",
+        "PDF"
+      ],
+      "source": "free-for-dev",
+      "sourceLabel": "free-for.dev",
+      "sourceSection": "Screenshot APIs",
+      "reason": "needs review",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "undertone-offline-encrypted-messaging-using-near-ultrasonic-sound",
+      "name": "Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 1,
+      "freeReason": "open-source",
+      "summary": "Undertone – Offline encrypted messaging using near-ultrasonic sound. hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "2027-military-pay-chart-basic-pay-bah-and-bas-calculator",
+      "name": "2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator",
+      "url": "https://2027militarypaychart.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "a-music-box-for-your-2026-github-graph",
+      "name": "A music box for your 2026 GitHub graph",
+      "url": "https://github.burd.in/u/buburdin",
+      "category": "images",
+      "categoryConfidence": 0.73,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "A music box for your 2026 GitHub graph. i literally woke up one day with an image of a GitHub contribution graph going through a hand-cranked music box. i wanted to one-shot it but spent 2 weeks massaging the details and looking for the…",
+      "tags": [
+        "AI",
+        "Images",
+        "Audio"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "simulate-physical-sound-in-browser",
+      "name": "Simulate Physical Sound in Browser",
+      "url": "https://douglastarr.com/shaker",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Simulate Physical Sound in Browser.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "a-score-synced-annotated-listening-guide-for-classical-music",
+      "name": "A score-synced annotated listening guide for classical music",
+      "url": "https://tamersalama.github.io/annotated-listening/antar",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "A score-synced annotated listening guide for classical music. This is a first attempt: Movement IV of Rimsky-Korsakov&#x27;s Antar, with timed notes on the story, the themes, an orchestra map with melody carriers, synced to the performance…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "deterministic-spf-10-lookup-dmarc-dkim-and-mta-sts-auditor-edge",
+      "name": "Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge)",
+      "url": "https://mailauth-api.getlancreations.workers.dev",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Deterministic SPF 10-Lookup, DMARC, DKIM and MTA-STS Auditor (Edge).",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "easle-daily-game-can-you-guess-the-artist-from-1-colour",
+      "name": "Easle – Daily game, can you guess the artist from 1 colour?",
+      "url": "https://easle.net",
+      "category": "images",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Easle – Daily game, can you guess the artist from 1 colour?. Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It always starts with 1 colour (typically…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-16"
+    },
+    {
+      "id": "nak-nak-the-web-rebuilt-as-sandboxed-risc-v-apps-over-quic",
+      "name": "NAK (nak://), the web rebuilt as sandboxed RISC-V apps over QUIC",
+      "url": "https://petros-papatheodorou.dev/writing/nak/introducing-nak",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "NAK (nak://), the web rebuilt as sandboxed RISC-V apps over QUIC.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-16"
     }
   ]
 }
