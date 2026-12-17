@@ -427,13 +427,28 @@
         "https://jlptread.com/words/furigana",
         "https://getparle.app/french-vowel-trainer",
         "https://hsktest.online/hsk-1-grammar-guide",
-        "https://github.com/smresponsibilities/omniscrobbler"
+        "https://github.com/smresponsibilities/omniscrobbler",
+        "https://github.com/xgirls-dev/fern",
+        "https://github.com/DragonKingIO/Cadenza-voice",
+        "https://pseudo-generator.com",
+        "https://photo-time-check.reassuringpineapple64.chatgpt.site",
+        "https://font-picker.com",
+        "https://color-palette.net",
+        "https://spokesx.com/tools/short-form-video-specs-checker",
+        "https://proofwork-desk.pages.dev/captions",
+        "https://removebackgroundmusic.com",
+        "https://ai-stem-splitter.com",
+        "https://leftrightsoundtest.com",
+        "https://tap-tempo.net",
+        "https://zzgtylor.github.io/WordCut",
+        "https://pdftablekit.com",
+        "https://picslimly.com"
       ],
-      "etag": "W/\"6d70a7229f3efa586a362cdb2a13af7596901868f939c6673bac1b7c17deb02b\"",
+      "etag": "W/\"1b6300b8084fe2f3c31598db919cb830841816f18476a1ec5a42ce65ebe5e6f5\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-16T09:34:41.451Z",
-      "lastRunAt": "2026-12-16T09:34:41.451Z"
+      "lastFetchedAt": "2026-12-17T14:40:27.557Z",
+      "lastRunAt": "2026-12-17T14:40:27.557Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -609,11 +624,11 @@
         "https://weflayr.com",
         "https://screenshotengine.com"
       ],
-      "etag": "W/\"337de42aca4ff02954e10d89dd900837a77b83a15ca7d4ca9ea282b7f2ea7b46\"",
+      "etag": "W/\"995c2bcca4e0ba4134557452e8df0ec909069587af2655b1e7ea5503f281179c\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-16T09:34:41.451Z",
-      "lastRunAt": "2026-12-16T09:34:41.451Z"
+      "lastFetchedAt": "2026-12-17T14:40:27.557Z",
+      "lastRunAt": "2026-12-17T14:40:27.557Z"
     },
     "show-hn": {
       "initialized": true,
@@ -1112,13 +1127,40 @@
         "https://easle.net",
         "https://petros-papatheodorou.dev/writing/nak/introducing-nak",
         "https://github.com/flatlogic/cadground",
-        "https://github.com/DelftThreatIntelligenceLab/pzip"
+        "https://github.com/DelftThreatIntelligenceLab/pzip",
+        "https://github.com/hanoixan/termpaper",
+        "https://github.com/inoion/Stream-Next-Fest",
+        "https://math3.tamnd.com",
+        "https://kycle.app",
+        "https://github.com/intentee/mist",
+        "https://noisemeterforclassroom.com",
+        "https://wisdomtable.ai",
+        "https://github.com/arden-hq/arden",
+        "https://github.com/ringlochid/polyact-cli",
+        "https://github.com/lipchanskiy/Winakase",
+        "https://strings.okturtles.org/en",
+        "https://github.com/libracoder/kiri",
+        "https://data.mta.info/rewind",
+        "https://tactile.earth/cloudburst",
+        "https://github.com/sohamw03/media-search",
+        "https://pocketmodels.riskgaming.com/welcome",
+        "https://relayhttp.com",
+        "https://github.com/push-in/pam",
+        "https://colotycoon.com",
+        "https://rendermate.com",
+        "https://stift.ink",
+        "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+        "https://kica.dev",
+        "https://positronflux.com",
+        "https://cymothoe.eu",
+        "https://television.wiki",
+        "https://goldfish.getalby.com"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1797396223,
-      "lastFetchedAt": "2026-12-16T09:34:41.451Z",
-      "lastRunAt": "2026-12-16T09:34:41.451Z"
+      "cursor": 1797508131,
+      "lastFetchedAt": "2026-12-17T14:40:27.557Z",
+      "lastRunAt": "2026-12-17T14:40:27.557Z"
     }
   }
 }
