@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:40:27.557Z",
+  "updatedAt": "2026-12-18T09:51:08.328Z",
   "tools": [
     {
       "id": "capcut",
@@ -2826,6 +2826,121 @@
       "auto": true,
       "guide": false,
       "order": 84
+    },
+    {
+      "id": "whiteboard-yc-w26-code-review-for-the-10k-line-pr",
+      "name": "Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build",
+      "category": "text",
+      "summary": "Whiteboard (YC W26) – code review for the 10k-line PR. Hello, we&#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&#x27;s similar to internal code review tools at Anthropic…",
+      "tags": [
+        "AI",
+        "Open source",
+        "Video"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser · Desktop",
+      "keywords": [
+        "ai",
+        "open source",
+        "video",
+        "whiteboard",
+        "w26",
+        "code",
+        "review",
+        "10k-line",
+        "hello",
+        "#x27",
+        "co-founders",
+        "which"
+      ],
+      "monogram": "W(",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-18",
+      "lastChecked": "2026-12-18",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 85
+    },
+    {
+      "id": "99-compatible-mit-licensed-cleanroom-implementation-of-apple-iie-rom",
+      "name": "99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs",
+      "category": "images",
+      "summary": "99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM. This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren&#x27;t…",
+      "tags": [
+        "AI",
+        "Images"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "images",
+        "compatible",
+        "mit-licensed",
+        "cleanroom",
+        "implementation",
+        "apple",
+        "iie",
+        "rom",
+        "something",
+        "only",
+        "companies"
+      ],
+      "monogram": "9C",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-18",
+      "lastChecked": "2026-12-18",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 86
+    },
+    {
+      "id": "we-built-an-ml-engineer-agent-that-topped-openais-mle-bench",
+      "name": "We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://impulselabs.ai",
+      "category": "text",
+      "summary": "We built an ML engineer agent that topped OpenAI's MLE-bench. Hi HN, I&#x27;m Eshan, founder & CEO of Impulse AI. We&#x27;ve built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and…",
+      "tags": [
+        "AI",
+        "Writing"
+      ],
+      "tier": "Free",
+      "tierClass": "tier tier-free",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "writing",
+        "built",
+        "engineer",
+        "agent",
+        "topped",
+        "openai",
+        "mle-bench",
+        "#x27",
+        "eshan",
+        "founder",
+        "ceo"
+      ],
+      "monogram": "WB",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-18",
+      "lastChecked": "2026-12-18",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 87
     }
   ]
 }

@@ -447,8 +447,8 @@
       "etag": "W/\"1b6300b8084fe2f3c31598db919cb830841816f18476a1ec5a42ce65ebe5e6f5\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-17T14:40:27.557Z",
-      "lastRunAt": "2026-12-17T14:40:27.557Z"
+      "lastFetchedAt": "2026-12-18T09:51:08.328Z",
+      "lastRunAt": "2026-12-18T09:51:08.328Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -627,8 +627,8 @@
       "etag": "W/\"995c2bcca4e0ba4134557452e8df0ec909069587af2655b1e7ea5503f281179c\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-17T14:40:27.557Z",
-      "lastRunAt": "2026-12-17T14:40:27.557Z"
+      "lastFetchedAt": "2026-12-18T09:51:08.328Z",
+      "lastRunAt": "2026-12-18T09:51:08.328Z"
     },
     "show-hn": {
       "initialized": true,
@@ -1154,13 +1154,32 @@
         "https://positronflux.com",
         "https://cymothoe.eu",
         "https://television.wiki",
-        "https://goldfish.getalby.com"
+        "https://goldfish.getalby.com",
+        "https://fredrin.com",
+        "https://flaremail.app",
+        "https://github.com/FedNazar/KittenRed",
+        "https://dotplane.ai/app",
+        "https://lukstei.com/dsh-plugins",
+        "https://onekeystroke.com/sounds/cherry-mx-black",
+        "https://whiteboard.build",
+        "https://mattermail.app/terminal",
+        "https://github.com/master4824/gta4-reversed",
+        "https://mightycamera.com/pro",
+        "https://mardo.app",
+        "https://github.com/Bicycle-HQ/bicycle-app",
+        "https://github.com/Foundry376/Mailspring/blob/master/README.md",
+        "https://evatype.dev",
+        "https://impulselabs.ai",
+        "https://github.com/openspans/openspans",
+        "https://openii.gs",
+        "https://open-racer.com/sim",
+        "https://apps.apple.com/us/app/desktop-colour-picker/id6815316384?mt=12"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1797508131,
-      "lastFetchedAt": "2026-12-17T14:40:27.557Z",
-      "lastRunAt": "2026-12-17T14:40:27.557Z"
+      "cursor": 1797583700,
+      "lastFetchedAt": "2026-12-18T09:51:08.328Z",
+      "lastRunAt": "2026-12-18T09:51:08.328Z"
     }
   }
 }
