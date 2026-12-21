@@ -447,8 +447,8 @@
       "etag": "W/\"1b6300b8084fe2f3c31598db919cb830841816f18476a1ec5a42ce65ebe5e6f5\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-18T09:51:08.328Z",
-      "lastRunAt": "2026-12-18T09:51:08.328Z"
+      "lastFetchedAt": "2026-12-21T11:12:02.438Z",
+      "lastRunAt": "2026-12-21T11:12:02.438Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -622,13 +622,14 @@
         "https://app.page",
         "https://claix.dev",
         "https://weflayr.com",
-        "https://screenshotengine.com"
+        "https://screenshotengine.com",
+        "https://urlchart.com"
       ],
-      "etag": "W/\"995c2bcca4e0ba4134557452e8df0ec909069587af2655b1e7ea5503f281179c\"",
+      "etag": "W/\"2fe6b953f77476957ed2453309d97fc73e706ecc60ccfdfc1a0d59a717cb92db\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-18T09:51:08.328Z",
-      "lastRunAt": "2026-12-18T09:51:08.328Z"
+      "lastFetchedAt": "2026-12-21T11:12:02.438Z",
+      "lastRunAt": "2026-12-21T11:12:02.438Z"
     },
     "show-hn": {
       "initialized": true,
@@ -1173,13 +1174,57 @@
         "https://github.com/openspans/openspans",
         "https://openii.gs",
         "https://open-racer.com/sim",
-        "https://apps.apple.com/us/app/desktop-colour-picker/id6815316384?mt=12"
+        "https://apps.apple.com/us/app/desktop-colour-picker/id6815316384?mt=12",
+        "https://github.com/SouKot/HERMES-Studio",
+        "https://news.ycombinator.com/item?id=50983673",
+        "https://stablebar.app",
+        "https://motionscript.dev",
+        "https://macedotavares.github.io/aleph",
+        "https://nounogram.com",
+        "https://pianojazz.nyc",
+        "https://vespin.dev",
+        "https://lilt.work",
+        "https://github.com/hitxueliang/cancel-without-pain",
+        "https://news.ycombinator.com/item?id=50976084",
+        "https://store.steampowered.com/app/2961120/Shop_Crush",
+        "https://news.ycombinator.com/item?id=50975131",
+        "https://github.com/xibe-ai/xibe",
+        "https://github.com/gianklug/esp-dect",
+        "https://colormatchinggame.app",
+        "https://github.com/jonclegg/lambda-vpn",
+        "https://antoinemopa.github.io/tree-2026?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+        "https://github.com/jeboldman-rgb/hyper-palace-4d",
+        "https://postermaker2000.com",
+        "https://arcglass.io/review",
+        "https://github.com/ktataa/patchbay",
+        "https://narioinc.github.io/sentinel-v2",
+        "https://nergal.se",
+        "https://mlnews.fyi",
+        "https://agentsplit.net",
+        "https://news.ycombinator.com/item?id=50957838",
+        "https://github.com/Mecsocse/dni-seguro-pdf",
+        "https://getpippin.dev",
+        "https://github.com/V3sr/chonk.cpp",
+        "https://taicu.org/cuddle",
+        "https://ocrarena.ai",
+        "https://onsi.github.io/mosaic",
+        "https://github.com/hridaya423/kelvin",
+        "https://news.ycombinator.com/item?id=50954111",
+        "https://github.com/zerobounds/axiomzero",
+        "https://sapphire-lang.org/playground",
+        "https://femto.style",
+        "https://frostline.sh",
+        "https://github.com/benkilcoyne10-dev/tactwell",
+        "https://so.verne.sh",
+        "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+        "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+        "https://github.com/jordanful/supergif"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1797583700,
-      "lastFetchedAt": "2026-12-18T09:51:08.328Z",
-      "lastRunAt": "2026-12-18T09:51:08.328Z"
+      "cursor": 1797834975,
+      "lastFetchedAt": "2026-12-21T11:12:02.438Z",
+      "lastRunAt": "2026-12-21T11:12:02.438Z"
     }
   }
 }
