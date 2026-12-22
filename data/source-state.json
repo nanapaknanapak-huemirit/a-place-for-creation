@@ -447,8 +447,8 @@
       "etag": "W/\"1b6300b8084fe2f3c31598db919cb830841816f18476a1ec5a42ce65ebe5e6f5\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-21T11:12:02.438Z",
-      "lastRunAt": "2026-12-21T11:12:02.438Z"
+      "lastFetchedAt": "2026-12-22T11:04:03.655Z",
+      "lastRunAt": "2026-12-22T11:04:03.655Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -625,11 +625,11 @@
         "https://screenshotengine.com",
         "https://urlchart.com"
       ],
-      "etag": "W/\"2fe6b953f77476957ed2453309d97fc73e706ecc60ccfdfc1a0d59a717cb92db\"",
+      "etag": "W/\"acf516d9d1b9f51c414606ec151f8d618abd6d2cdc45aeb7c011acfe0b108914\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-21T11:12:02.438Z",
-      "lastRunAt": "2026-12-21T11:12:02.438Z"
+      "lastFetchedAt": "2026-12-22T11:04:03.655Z",
+      "lastRunAt": "2026-12-22T11:04:03.655Z"
     },
     "show-hn": {
       "initialized": true,
@@ -1218,13 +1218,28 @@
         "https://so.verne.sh",
         "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
         "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
-        "https://github.com/jordanful/supergif"
+        "https://github.com/jordanful/supergif",
+        "https://news.ycombinator.com/item?id=51003559",
+        "https://keyvalstore.com",
+        "https://github.com/svviitzerland/spindle",
+        "https://github.com/inoion/Human-Reach-500",
+        "https://github.com/day50-dev/unrefuse",
+        "https://mesmer.tools/free-tools/tts-generator",
+        "https://ai-arena.dev",
+        "https://webxtract.taekim.dev",
+        "https://describebrowser.com",
+        "https://araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab",
+        "https://github.com/ClickHouse/chmig",
+        "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
+        "https://github.com/NoyceDev/noyce",
+        "https://bar.snowtarn.dev/replays",
+        "https://sparcero.com/apis/eu-uk-exchanges"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1797834975,
-      "lastFetchedAt": "2026-12-21T11:12:02.438Z",
-      "lastRunAt": "2026-12-21T11:12:02.438Z"
+      "cursor": 1797929077,
+      "lastFetchedAt": "2026-12-22T11:04:03.655Z",
+      "lastRunAt": "2026-12-22T11:04:03.655Z"
     }
   }
 }

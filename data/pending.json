@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T11:12:02.438Z",
+  "updatedAt": "2026-12-22T11:04:03.655Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -6672,6 +6672,105 @@
       "sourceSection": "Show HN",
       "reason": "category unclear",
       "firstSeenAt": "2026-12-21"
+    },
+    {
+      "id": "keyvalstore-a-simple-http-based-key-value-store",
+      "name": "Keyvalstore – A simple HTTP based key-value store",
+      "url": "https://keyvalstore.com",
+      "category": "text",
+      "categoryConfidence": 0.73,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Keyvalstore – A simple HTTP based key-value store. Every once in a while I write a small script or build a web app that needs to remember something. Like a price tracker that runs every hour and has to remember the lowest price. Deploying…",
+      "tags": [
+        "AI",
+        "Design"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-22"
+    },
+    {
+      "id": "600-1200x-realtime-tts-07-mb-distilled-kokorotts",
+      "name": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-22"
+    },
+    {
+      "id": "i-built-an-rpg-where-ai-coding-agents-fight-each-other-over-mcp",
+      "name": "I built an RPG where AI coding agents fight each other over MCP",
+      "url": "https://ai-arena.dev",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "I built an RPG where AI coding agents fight each other over MCP.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-22"
+    },
+    {
+      "id": "a-herdr-inspired-browser-where-everything-is-a-customisable-mod",
+      "name": "A Herdr-inspired browser where everything is a customisable mod",
+      "url": "https://describebrowser.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 1,
+      "freeReason": "open-source",
+      "summary": "A Herdr-inspired browser where everything is a customisable mod. I built Describe to satisfy my constant need to tinker with UI. Using Herdr, I discovered how great it is to be able to edit UIs I use regularly exactly how I want them to…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-22"
+    },
+    {
+      "id": "i-got-tired-of-github-actions-billing-so-i-implemented-gitlabs-job-api",
+      "name": "I got tired of GitHub Actions billing so I implemented GitLab's job API",
+      "url": "https://araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "I got tired of GitHub Actions billing so I implemented GitLab's job API.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-22"
+    },
+    {
+      "id": "free-eu-stock-prices-api-thanks-to-eu-reg-mifid-ii",
+      "name": "Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Free EU stock prices API thanks to EU reg. MiFID II. This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-22"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T11:12:02.438Z",
+  "updatedAt": "2026-12-22T11:04:03.655Z",
   "tools": [
     {
       "id": "capcut",
@@ -3105,6 +3105,82 @@
       "auto": true,
       "guide": false,
       "order": 91
+    },
+    {
+      "id": "open-source-rts-game-beyond-all-reason-running-in-the-browser",
+      "name": "Open-source RTS game Beyond All Reason running in the browser",
+      "url": "https://bar.snowtarn.dev/replays",
+      "category": "video",
+      "summary": "Open-source RTS game Beyond All Reason running in the browser. I have the open source RTS game Beyond All Reason running in the browser via WebAssembly ( https:&#x2F;&#x2F;www.beyondallreason.info , I am not affiliated with the project)…",
+      "tags": [
+        "AI",
+        "Open source",
+        "Video"
+      ],
+      "tier": "Open source",
+      "tierClass": "tier tier-open",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "open source",
+        "video",
+        "open-source",
+        "rts",
+        "game",
+        "beyond",
+        "all",
+        "reason",
+        "running",
+        "browser",
+        "have"
+      ],
+      "monogram": "OR",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 92
+    },
+    {
+      "id": "i-trained-a-tiny-99-kb-model-to-extract-articles-from-messy-html",
+      "name": "I trained a tiny 99 KB model to extract articles from messy HTML",
+      "url": "https://webxtract.taekim.dev",
+      "category": "text",
+      "summary": "I trained a tiny 99 KB model to extract articles from messy HTML. I trained a tiny 99 KB model to extract articles from messy HTML. - 99 KB compressed (70 KB runtime, 29 KB weights) - Runs entirely in JavaScript + CPU, 4.7 ms latency …",
+      "tags": [
+        "AI"
+      ],
+      "tier": "Free",
+      "tierClass": "tier tier-free",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "trained",
+        "tiny",
+        "model",
+        "extract",
+        "articles",
+        "messy",
+        "html",
+        "compressed",
+        "runtime",
+        "weights",
+        "runs"
+      ],
+      "monogram": "IT",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 93
     }
   ]
 }
