@@ -447,8 +447,8 @@
       "etag": "W/\"1b6300b8084fe2f3c31598db919cb830841816f18476a1ec5a42ce65ebe5e6f5\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-25T08:41:21.203Z",
-      "lastRunAt": "2026-12-25T08:41:21.203Z"
+      "lastFetchedAt": "2026-12-26T10:42:26.773Z",
+      "lastRunAt": "2026-12-26T10:42:26.773Z"
     },
     "free-for-dev": {
       "initialized": true,
@@ -628,8 +628,8 @@
       "etag": "W/\"91890ae4f8fda2b4d6fb9923043bc49f5900ae69b0abf400fca4cfd7b5d4c830\"",
       "lastModified": null,
       "cursor": 0,
-      "lastFetchedAt": "2026-12-25T08:41:21.203Z",
-      "lastRunAt": "2026-12-25T08:41:21.203Z"
+      "lastFetchedAt": "2026-12-26T10:42:26.773Z",
+      "lastRunAt": "2026-12-26T10:42:26.773Z"
     },
     "show-hn": {
       "initialized": true,
@@ -1299,13 +1299,35 @@
         "https://bento.threedots.tech",
         "https://apollo.rokas.dev",
         "https://smartestchesscountry.vercel.app",
-        "https://github.com/scottvr/vizbin"
+        "https://github.com/scottvr/vizbin",
+        "https://github.com/frizzoot/Scuro",
+        "https://github.com/context-dot-dev/blood-browser",
+        "https://rickshawbench.com",
+        "https://oye.greg.technology",
+        "https://apps.apple.com/at/app/atlas-library/id6849308820",
+        "https://github.com/ryanseys/zr",
+        "https://billy.tilt.computer",
+        "https://kovaboard.app",
+        "https://github.com/italianconcerto/roguelm",
+        "https://github.com/ErikHellman/kiri",
+        "https://swaptryon.com",
+        "https://microsprite.com",
+        "https://rejigged.app",
+        "https://github.com/cr0sh/leo-public",
+        "https://hacklab.so",
+        "https://fireplace.by.dai.studio",
+        "https://github.com/cl3m/swift-native",
+        "https://aprompt.org",
+        "https://github.com/kalaksi/lightkeeper",
+        "https://pixelart.studio",
+        "https://ravens.run",
+        "https://github.com/curioswitch/ru-re2"
       ],
       "etag": null,
       "lastModified": null,
-      "cursor": 1798181412,
-      "lastFetchedAt": "2026-12-25T08:41:21.203Z",
-      "lastRunAt": "2026-12-25T08:41:21.203Z"
+      "cursor": 1798259529,
+      "lastFetchedAt": "2026-12-26T10:42:26.773Z",
+      "lastRunAt": "2026-12-26T10:42:26.773Z"
     }
   }
 }

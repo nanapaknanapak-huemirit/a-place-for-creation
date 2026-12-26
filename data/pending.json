@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:41:21.203Z",
+  "updatedAt": "2026-12-26T10:42:26.773Z",
   "items": [
     {
       "id": "how-deep-is-the-riemann-hypothesis-an-interactive-explainer",
@@ -7180,6 +7180,214 @@
       "sourceSection": "Show HN",
       "reason": "category unclear",
       "firstSeenAt": "2026-12-25"
+    },
+    {
+      "id": "which-ai-builds-the-best-3d-models",
+      "name": "Which AI builds the best 3D models?",
+      "url": "https://rickshawbench.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Which AI builds the best 3D models?.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "oye-forever",
+      "name": "Oye, Forever",
+      "url": "https://oye.greg.technology",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Oye, Forever.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "atlas-on-device-wikipedia-and-on-device-ai",
+      "name": "Atlas: on-device Wikipedia and on-device AI",
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Atlas: on-device Wikipedia and on-device AI. TL;DR: 1M wikipedia articles stored on-device Apple Foundation Model or Gemma 4 on-device AI agent has access to the on-device wikipedia search Works fully offline, no account creation, no…",
+      "tags": [
+        "AI",
+        "Images",
+        "Text"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "billy-rayguess-the-movie-with-people-removed-from-the-shot",
+      "name": "Billy Ray:guess the movie with people removed from the shot",
+      "url": "https://billy.tilt.computer",
+      "category": "video",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Billy Ray:guess the movie with people removed from the shot. Just a little xmas game for any movie nerd, new day, new movie Have fun!",
+      "tags": [
+        "Video"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "kova-board-local-first-kanban-gantt-and-concept-board",
+      "name": "Kova Board – Local-first Kanban, Gantt, and concept board",
+      "url": "https://kovaboard.app",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Kova Board – Local-first Kanban, Gantt, and concept board.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "clothes-swap-browser-based-ai-clothes-swapping-on-device-and-private",
+      "name": "Clothes Swap – browser-based AI clothes swapping, on-device and private",
+      "url": "https://swaptryon.com",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Clothes Swap – browser-based AI clothes swapping, on-device and private.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "microsprite-pixel-art-editor-with-godotphaser-export-and-mcp",
+      "name": "Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com",
+      "category": "images",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Microsprite – Pixel art editor with Godot/Phaser export and MCP.",
+      "tags": [
+        "Editor"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "free access unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "rejigged-new-designs-from-technic-sets-you-already-own",
+      "name": "Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app",
+      "category": "images",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Rejigged - New Designs from Technic sets you already own. I&#x27;m a software engineer and (naturally) a huge LEGO fan. I&#x27;ve 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought…",
+      "tags": [
+        "AI",
+        "Design"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "pinterest-for-sideprojects",
+      "name": "Pinterest for Sideprojects",
+      "url": "https://hacklab.so",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Pinterest for Sideprojects. I wanted to have a place where I can see all the amazing things people are building over Christmas so here it is. I would love to see what u guys are working on and get any feedback about it. eventually I would…",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "fireplace",
+      "name": "Fireplace",
+      "url": "https://fireplace.by.dai.studio",
+      "category": null,
+      "categoryConfidence": 0,
+      "freeConfidence": 0.45,
+      "freeReason": "source-baseline",
+      "summary": "Fireplace. A relaxing fireplace in your browser. Happy Holidays from DAI Studio.",
+      "tags": [],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category unclear",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "open-source-pixel-art-games-harness",
+      "name": "Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio",
+      "category": "images",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 1,
+      "freeReason": "open-source",
+      "summary": "Open-source Pixel Art games harness. visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones…",
+      "tags": [
+        "AI",
+        "Open source"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-26"
+    },
+    {
+      "id": "ravens-start-a-task-in-one-ai-pick-it-up-in-another",
+      "name": "Ravens - Start a task in one AI, pick it up in another",
+      "url": "https://ravens.run",
+      "category": "text",
+      "categoryConfidence": 0.67,
+      "freeConfidence": 0.85,
+      "freeReason": "free",
+      "summary": "Ravens - Start a task in one AI, pick it up in another. I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you&#x27;re working…",
+      "tags": [
+        "AI"
+      ],
+      "source": "show-hn",
+      "sourceLabel": "Show HN",
+      "sourceSection": "Show HN",
+      "reason": "category confidence too low",
+      "firstSeenAt": "2026-12-26"
     }
   ]
 }

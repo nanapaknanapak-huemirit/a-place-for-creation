@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:41:21.203Z",
+  "updatedAt": "2026-12-26T10:42:26.773Z",
   "tools": [
     {
       "id": "capcut",
@@ -3220,6 +3220,40 @@
       "auto": true,
       "guide": false,
       "order": 94
+    },
+    {
+      "id": "aprompt-500-free-ai-photo-prompts-for-gemini-and-chatgpt",
+      "name": "APrompt – 500 free AI photo prompts for Gemini and ChatGPT",
+      "url": "https://aprompt.org",
+      "category": "images",
+      "summary": "APrompt – 500 free AI photo prompts for Gemini and ChatGPT.",
+      "tags": [
+        "AI",
+        "Photos"
+      ],
+      "tier": "Free",
+      "tierClass": "tier tier-free",
+      "access": "Browser",
+      "keywords": [
+        "ai",
+        "photos",
+        "aprompt",
+        "500",
+        "photo",
+        "prompts",
+        "gemini",
+        "chatgpt"
+      ],
+      "monogram": "A–",
+      "source": "show-hn",
+      "sourceUrl": "https://hn.algolia.com/api/v1/search_by_date",
+      "sourceSection": "Show HN",
+      "addedAt": "2026-12-26",
+      "lastChecked": "2026-12-26",
+      "status": "active",
+      "auto": true,
+      "guide": false,
+      "order": 95
     }
   ]
 }
